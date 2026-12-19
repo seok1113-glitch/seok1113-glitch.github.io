@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seok1113-glitch.github.io/sitemap.xml
