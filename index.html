@@ -727,7 +727,7 @@
       <div class="menu-reserve" id="reserve-menu">
         <div class="menu-reserve-head">
           <h3>예약 전용 메뉴 <span class="tag">예약 필수</span></h3>
-          <p>수육과 생선구이는 미리 예약해 주셔야 준비가 가능합니다. 누르면 예약하기로 이동합니다. 가족 외식·생일파티·소모임 사전 예약 가능 — 가격 문의는 전화(033-521-9995)로 해 주세요.</p>
+          <p>수육과 생선구이는 미리 예약해 주셔야 준비가 가능합니다. 누르면 예약하기로 이동합니다. 가족 외식·생일파티·소모임 사전 예약 가능 — 생선구이는 1인 15,000원 · 3인 이상 예약, 수육은 중 39,000원 · 대 50,000원입니다. 문의는 전화(033-521-9995)로 해 주세요.</p>
         </div>
         <div class="menu-reserve-items">
           <a class="reserve-item" href="#booking" data-bk-menu="meat" aria-label="수육 (6시간 전 예약) — 예약하기로 이동">
@@ -757,7 +757,7 @@
         <p class="eyebrow">Reservation</p>
         <h2 class="sec-title" id="booking-title">예약하기</h2>
         <p class="sec-desc">매장 방문 예약을 미리 남겨 주세요. <b>온라인으로 예약이 바로 확정되는 것은 아니며, 전화·문자 접수 후 가게 확인으로 확정됩니다.</b></p>
-        <p class="sec-desc" style="margin-top:6px">가족 외식·생일파티·소모임 사전 예약 가능 — 수육(6시간 전 예약)·생선구이(2시간 전 예약) 같은 예약 전용 메뉴도 함께 신청할 수 있습니다.</p>
+        <p class="sec-desc" style="margin-top:6px"><b>예약은 3인 이상부터 가능합니다.</b> 가족 외식·생일파티·소모임 사전 예약 가능 — 수육(6시간 전 예약)·생선구이(2시간 전 예약) 같은 예약 전용 메뉴도 함께 신청할 수 있습니다.</p>
       </div>
 
       <div class="booking-samples">
@@ -782,15 +782,15 @@
             <div class="bk-opts" role="group" aria-labelledby="bkMenuLabel">
               <label class="bk-opt">
                 <input type="checkbox" name="bkMenu" value="seat" checked>
-                <span class="bk-opt-t">일반 좌석 예약(현장 주문)<em>지금부터 30분 이후 예약 가능 · 현장에서 메뉴 주문</em></span>
+                <span class="bk-opt-t">일반 좌석 예약(현장 주문)<em>지금부터 30분 이후 예약 가능 · 현장에서 메뉴 주문 · 3인 이상 예약</em></span>
               </label>
               <label class="bk-opt">
                 <input type="checkbox" name="bkMenu" value="meat">
-                <span class="bk-opt-t">수육 (6시간 전 예약)<em>최소 6시간 전 예약 필수 · 가격 문의</em></span>
+                <span class="bk-opt-t">수육 (6시간 전 예약)<em>최소 6시간 전 예약 필수 · 중 39,000원 · 대 50,000원 · 3인 이상 예약</em></span>
               </label>
               <label class="bk-opt">
                 <input type="checkbox" name="bkMenu" value="fish">
-                <span class="bk-opt-t">생선구이 (2시간 전 예약)<em>최소 2시간 전 예약 필수 · 가격 문의</em></span>
+                <span class="bk-opt-t">생선구이 (2시간 전 예약)<em>최소 2시간 전 예약 필수 · 1인 15,000원 · 3인 이상 예약</em></span>
               </label>
             </div>
             <p class="bk-lead" id="bkLeadHint" aria-live="polite"></p>
@@ -1363,6 +1363,10 @@
 
   // 예약 메뉴별 최소 예약 시간(분): 일반 좌석 30분 · 생선구이 2시간 · 수육 6시간.
   // 여러 개를 고르면 그중 가장 긴 기준을 적용한다 (수육+생선구이 → 6시간).
+  // 생선구이는 1인 15,000원(3인 이상 예약), 수육은 중 39,000원 · 대 50,000원(6시간 전 예약).
+  // 예약은 메뉴와 관계없이 3인 이상부터 가능하다.
+  var FISH_UNIT_PRICE = 15000;
+  var MIN_BOOKING_PARTY = 3;
   var BK_MENUS = {
     seat: { label: "일반 좌석 예약(현장 주문)", lead: 30 },
     meat: { label: "수육 (6시간 전 예약)", lead: 360 },
@@ -1378,6 +1382,28 @@
       }
     });
     return out;
+  }
+
+  // 인원 수 선택값에서 숫자를 읽는다. '11명 이상 (단체)'은 정확한 수를 알 수 없어 null.
+  function bookingPartyCount(val) {
+    if (val === undefined || val === null) val = bkParty ? bkParty.value : "";
+    val = String(val);
+    if (val.indexOf("이상") !== -1) return null;
+    var m = /^(\d+)/.exec(val);
+    return m ? +m[1] : null;
+  }
+
+  // 예약은 3인 이상부터 가능하다 (모든 예약 메뉴 공통, 3인 미만이면 예약을 막는다).
+  function bookingPartyTooSmall(partyVal) {
+    var n = bookingPartyCount(partyVal);
+    return n !== null && n < MIN_BOOKING_PARTY;
+  }
+
+  // 생선구이 금액: 1인 15,000원 × 인원 수 (3인 = 45,000원부터).
+  function fishPriceText(partyVal) {
+    var n = bookingPartyCount(partyVal);
+    if (n === null) return "1인 15,000원 (11명 이상 단체는 전화로 금액 안내)";
+    return "1인 15,000원 × " + n + "명 = " + (n * FISH_UNIT_PRICE).toLocaleString("ko-KR") + "원";
   }
 
   function bookingLeadMinutes(sel) {
@@ -1540,6 +1566,13 @@
       } else {
         text = "일반 좌석 예약은 지금부터 30분 이후 시간부터 예약할 수 있습니다.";
       }
+      if (bookingPartyTooSmall(bkParty ? bkParty.value : "")) {
+        text += " 예약은 3인 이상부터 가능합니다. 인원 수를 3명 이상으로 선택해 주세요.";
+        warn = true;
+      } else {
+        if (hasMeat) text += " 수육 가격은 중 39,000원 · 대 50,000원입니다.";
+        if (hasFish) text += " 생선구이 금액은 " + fishPriceText() + "입니다.";
+      }
       var e = earliestBookingSlot(lead);
       if (e) text += " 가장 빠른 예약 시간은 " + e.label + "입니다.";
       if (bkJumpNote) {
@@ -1570,6 +1603,7 @@
     refreshBookingTimeUI();
     bkDate.addEventListener("change", refreshBookingTimeUI);
     bkMenuInputs.forEach(function (cb) { cb.addEventListener("change", refreshBookingTimeUI); });
+    if (bkParty) bkParty.addEventListener("change", updateLeadHint);
   }
 
   // 대표 메뉴 섹션의 '예약 전용 메뉴'(수육·생선구이)를 누르면 해당 메뉴를 체크하고 예약하기로 이동한다.
@@ -1601,6 +1635,7 @@
       var msg = "";
       var focusEl = null;
       if (!sel.length) { msg = "예약 메뉴를 하나 이상 선택해 주세요."; focusEl = bkMenuInputs[0]; }
+      else if (bookingPartyTooSmall(party)) { msg = "예약은 3인 이상부터 가능합니다. 인원 수를 3명 이상으로 선택해 주세요."; focusEl = bkParty; }
       else if (!dateVal) { msg = "예약 날짜를 선택해 주세요."; focusEl = bkDate; }
       else if (dateVal < nowStr) { msg = "지난 날짜는 예약할 수 없습니다. 오늘 이후 날짜를 선택해 주세요."; focusEl = bkDate; }
       else if (!timeVal) {
@@ -1636,16 +1671,18 @@
       var dateLabel = dateLongLabel(dateVal);
       var menuText = bookingMenuLabel(sel);
       var noticeText = bookingAdvanceNotice(sel);
+      var fishPrice = sel.indexOf("fish") !== -1 ? fishPriceText(party) : "";
+      var meatPrice = sel.indexOf("meat") !== -1 ? "중 39,000원 · 대 50,000원" : "";
       var rows = [
         ["날짜", dateLabel],
         ["시간", timeVal],
         ["예약 메뉴", menuText],
         ["사전 예약 안내", noticeText],
-        ["인원", party],
-        ["성함", name],
-        ["연락처", phone],
-        ["요청사항", memo || "없음"]
+        ["인원", party]
       ];
+      if (meatPrice) rows.push(["수육 가격", meatPrice]);
+      if (fishPrice) rows.push(["생선구이 금액", fishPrice]);
+      rows.push(["성함", name], ["연락처", phone], ["요청사항", memo || "없음"]);
       bkSummary.innerHTML = "";
       rows.forEach(function (r) {
         var dtEl = document.createElement("dt");
@@ -1674,6 +1711,8 @@
         "성함: " + name,
         "연락처: " + phone
       ];
+      if (meatPrice) lines.push("수육 가격: " + meatPrice);
+      if (fishPrice) lines.push("생선구이 금액: " + fishPrice);
       if (memo) lines.push("요청사항: " + memo);
       lines.push("(온라인 예약은 확정이 아니며, 전화·문자 접수 후 가게 확인으로 확정됩니다)");
       bkText = lines.join("\n");
