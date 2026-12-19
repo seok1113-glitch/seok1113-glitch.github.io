@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>대박이네 김치찜과냉면 | 동해 동회동 김치찜·살얼음 냉면</title>
+<meta name="description" content="강원특별자치도 동해시 동회동, 대박이네 김치찜과냉면. 삼겹·목살 김치찜과 살얼음 물냉면, 국밥. 매장 앞 넓은 무료 주차장. 033-521-9995">
+<meta name="theme-color" content="#A32A1E">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="대박이네 김치찜과냉면 | 동해 동회동 김치찜·살얼음 냉면">
+<meta property="og:description" content="동해 동회동, 깊은 맛의 김치찜과 살얼음 냉면. 매장 앞 넓은 무료 주차장.">
+<meta property="og:image" content="https://seok1113-glitch.github.io/images/hero.jpg">
+<meta property="og:locale" content="ko_KR">
+
+<!-- 웹폰트(Pretendard)를 못 불러오는 환경에서는 시스템 한글 폰트로 표시됩니다. -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23A32A1E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='34' font-weight='700' fill='%23FFFDF9' text-anchor='middle'%3E%EB%8C%80%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23A32A1E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='34' font-weight='700' fill='%23FFFDF9' text-anchor='middle'%3E%EB%8C%80%3C/text%3E%3C/svg%3E">
+
+<!--
+  대박이네 김치찜과냉면 공식 홈페이지 (단일 파일, GitHub Pages 호스팅)
+  ─────────────────────────────────────────────
+  · 고칠 곳
+    1) 메뉴·가격 : 아래 <section id="menu"> 안의 .menu-item 목록
+    2) 영업시간  : <section id="directions"> 의 영업시간 표 + <script> 안의 HOURS 값(지금 영업 중 표시용)
+    3) 배달앱 링크: 배달의민족·쿠팡이츠 매장 주소를 받으면 <section id="delivery"> 안의 버튼 href에 넣기
+    4) 음식 사진  : 각 메뉴 카드(.menu-card) 맨 위의 .menu-photo 이미지를 바꾸면 됩니다.
+  · 사진 : images/ 폴더(가로 최대 1200px, JPEG q82~84)
+-->
+<link rel="canonical" href="https://seok1113-glitch.github.io/">
+<meta property="og:url" content="https://seok1113-glitch.github.io/">
+
+<style>
+  :root{
+    --brand:#A32A1E;
+    --brand-600:#8A2117;
+    --brand-50:#FBEDE9;
+    --gold:#8A5A24;
+    --gold-soft:#C08A4A;
+    --ink:#221D1A;
+    --ink-2:#4C443E;
+    --ink-3:#6E635A;
+    --paper:#FFFDF9;
+    --paper-2:#F7F0E6;
+    --paper-3:#F1E7D8;
+    --line:#E7DCCC;
+    --shadow-sm:0 1px 2px rgba(52,38,28,.06), 0 6px 16px rgba(52,38,28,.05);
+    --shadow-md:0 2px 6px rgba(52,38,28,.07), 0 18px 40px rgba(52,38,28,.08);
+    --radius:18px;
+    --wrap:1080px;
+    --head-h:60px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important; transition:none!important} }
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-0.01em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  h1,h2,h3,p{margin:0}
+  img{display:block; max-width:100%}
+  a{color:inherit}
+  ul,ol{margin:0; padding:0; list-style:none}
+  [hidden]{display:none!important}
+  :focus-visible{outline:3px solid var(--gold); outline-offset:3px; border-radius:6px}
+
+  .wrap{width:100%; max-width:var(--wrap); margin:0 auto; padding:0 20px}
+  .skip{position:absolute; left:-9999px; top:0; z-index:100; background:#fff; color:var(--brand); padding:10px 16px; border-radius:0 0 10px 0}
+  .skip:focus{left:0}
+
+  /* ── 상단 바 ───────────────────────────── */
+  .site-head{
+    position:sticky; top:0; z-index:50;
+    height:var(--head-h);
+    display:flex; align-items:center;
+    background:rgba(255,253,249,.88);
+    backdrop-filter:saturate(1.4) blur(10px);
+    -webkit-backdrop-filter:saturate(1.4) blur(10px);
+    border-bottom:1px solid rgba(231,220,204,.9);
+  }
+  .head-in{display:flex; align-items:center; gap:16px; width:100%; max-width:var(--wrap); margin:0 auto; padding:0 20px}
+  .brand{display:flex; align-items:baseline; gap:8px; text-decoration:none; font-weight:800; font-size:18px; letter-spacing:-0.03em}
+  .brand .b-sub{font-size:12px; font-weight:600; color:var(--ink-3); letter-spacing:0}
+  .head-nav{display:none; margin-left:auto; gap:18px}
+  .head-nav a{text-decoration:none; font-size:14.5px; font-weight:600; color:var(--ink-2); padding:6px 0; border-bottom:2px solid transparent}
+  .head-nav a:hover{color:var(--brand); border-bottom-color:var(--brand-50)}
+  .head-tel{
+    margin-left:auto; display:inline-flex; align-items:center; gap:7px;
+    text-decoration:none; font-weight:700; font-size:14.5px;
+    color:var(--brand); background:var(--brand-50);
+    padding:9px 14px; border-radius:999px; border:1px solid #F2D9D2;
+  }
+  .head-tel:hover{background:#F7E1DA}
+  @media (min-width:900px){
+    :root{--head-h:68px}
+    .head-nav{display:flex}
+    .head-tel{margin-left:0}
+    .brand{font-size:19px}
+  }
+
+  /* ── 버튼 ─────────────────────────────── */
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:14px 22px; border-radius:999px;
+    font-size:15.5px; font-weight:700; letter-spacing:-0.02em;
+    text-decoration:none; border:1px solid transparent; cursor:pointer;
+    transition:transform .15s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--brand); color:#fff; box-shadow:0 8px 20px rgba(163,42,30,.26)}
+  .btn-primary:hover{background:var(--brand-600)}
+  .btn-glass{background:rgba(255,255,255,.14); color:#fff; border-color:rgba(255,255,255,.6); backdrop-filter:blur(6px)}
+  .btn-glass:hover{background:rgba(255,255,255,.24)}
+  .btn-line{background:#fff; color:var(--brand); border-color:#EAD9CE}
+  .btn-line:hover{background:var(--brand-50)}
+  .btn svg{flex:none}
+
+  /* ── 히어로 ────────────────────────────── */
+  .hero{position:relative; isolation:isolate; overflow:hidden; color:#fff; background:#2b1a12}
+  .hero-img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 42%; z-index:-2}
+  .hero::after{
+    content:""; position:absolute; inset:0; z-index:-1;
+    background:
+      linear-gradient(180deg, rgba(24,14,9,.62) 0%, rgba(24,14,9,.30) 20%, rgba(24,14,9,.52) 46%, rgba(24,14,9,.80) 74%, rgba(24,14,9,.93) 100%);
+  }
+  .hero-in{
+    position:relative;
+    min-height:min(86svh, 700px);
+    display:flex; flex-direction:column; justify-content:flex-end;
+    padding-top:72px;
+    padding-bottom:calc(34px + clamp(0px, 4.2vh, 34px));
+  }
+  .hero-kicker{
+    display:inline-flex; align-items:center; gap:8px; align-self:flex-start;
+    font-size:12.5px; font-weight:700; letter-spacing:.06em;
+    color:#FFF4E8; background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.28); border-radius:999px; padding:7px 13px;
+    backdrop-filter:blur(6px);
+  }
+  .hero h1{
+    margin:16px 0 0;
+    font-size:clamp(31px, 8.4vw, 54px);
+    line-height:1.14; font-weight:800; letter-spacing:-0.045em;
+    text-shadow:0 2px 24px rgba(0,0,0,.28);
+  }
+  .hero h1 .thin{display:block; font-size:.52em; font-weight:700; letter-spacing:-0.02em; color:#FBE7D6; margin-top:10px}
+  .hero-sub{margin-top:14px; max-width:34ch; font-size:clamp(14.5px,3.6vw,17px); color:#F6EADF; font-weight:500; line-height:1.6; text-shadow:0 1px 14px rgba(20,12,8,.45)}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px}
+  .hero-meta{display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:20px; font-size:13.5px; color:#EFDFCF; font-weight:600; text-shadow:0 1px 12px rgba(20,12,8,.5)}
+  .hero-meta span{display:inline-flex; align-items:center; gap:6px}
+
+  /* 영업 상태 표시 */
+  .status{
+    display:inline-flex; align-items:center; gap:8px; align-self:flex-start;
+    font-size:13.5px; font-weight:700; letter-spacing:-0.01em;
+    padding:7px 13px 7px 11px; border-radius:999px;
+    background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.34);
+    color:#fff; backdrop-filter:blur(6px);
+  }
+  .status .dot{width:8px; height:8px; border-radius:50%; background:#9C9389; flex:none}
+  .status.is-open .dot{background:#5BD68A; box-shadow:0 0 0 4px rgba(91,214,138,.22)}
+  .status.is-break .dot{background:#F5C15C; box-shadow:0 0 0 4px rgba(245,193,92,.2)}
+  .status.is-closed .dot{background:#B7ADA3}
+  .hero .status{margin-bottom:18px}
+
+  /* ── 요약 카드 (히어로 위로 겹침) ─────────── */
+  .facts{padding:0 0 8px}
+  .facts-card{
+    margin-top:-30px; position:relative; z-index:2;
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow-md);
+    display:grid; grid-template-columns:1fr; overflow:hidden;
+  }
+  .fact{display:flex; gap:13px; align-items:flex-start; padding:18px 20px}
+  .fact + .fact{border-top:1px solid #F0E7DA}
+  .fact .ico{width:38px; height:38px; border-radius:11px; background:var(--brand-50); color:var(--brand); display:grid; place-items:center; flex:none}
+  .fact dt{font-size:12.5px; font-weight:700; color:var(--ink-3); letter-spacing:.03em; margin-bottom:2px}
+  .fact dd{margin:0; font-size:15px; font-weight:700; color:var(--ink); line-height:1.45}
+  .fact dd small{display:block; font-weight:500; font-size:13px; color:var(--ink-3); margin-top:2px}
+  @media (min-width:760px){
+    .facts-card{grid-template-columns:repeat(3,1fr)}
+    .fact + .fact{border-top:0; border-left:1px solid #F0E7DA}
+  }
+
+  /* ── 섹션 공통 ─────────────────────────── */
+  section{padding:clamp(48px,8vw,76px) 0}
+  .eyebrow{
+    display:inline-block; font-size:12.5px; font-weight:800; letter-spacing:.14em;
+    color:var(--gold); text-transform:uppercase; margin-bottom:10px;
+  }
+  .sec-title{font-size:clamp(23px,5.2vw,32px); font-weight:800; letter-spacing:-0.04em; line-height:1.3}
+  .sec-desc{margin-top:12px; color:var(--ink-2); font-size:15.5px; max-width:56ch}
+  .sec-head{margin-bottom:clamp(24px,4vw,36px)}
+
+  /* ── 메뉴 ─────────────────────────────── */
+  #menu{background:linear-gradient(180deg, var(--paper-2), var(--paper) 60%)}
+  .menu-grid{display:grid; gap:16px; grid-template-columns:1fr}
+  @media (min-width:820px){ .menu-grid{grid-template-columns:repeat(3,1fr); align-items:start} }
+  .menu-card{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow-sm); overflow:hidden;
+    display:flex; flex-direction:column;
+  }
+  .menu-card-head{padding:22px 22px 16px; border-bottom:1px solid #F2EADE; background:#FFFCF6}
+  .menu-cat{display:flex; align-items:center; gap:9px; font-size:19px; font-weight:800; letter-spacing:-0.03em}
+  .menu-cat .tag{font-size:11.5px; font-weight:800; letter-spacing:.06em; color:var(--brand); background:var(--brand-50); border-radius:6px; padding:3px 7px}
+  .menu-cat-note{margin-top:6px; font-size:13.5px; color:var(--ink-3); font-weight:500}
+  .menu-photo{margin:0; aspect-ratio:1/1; overflow:hidden; background:var(--paper-3); border-bottom:1px solid #F2EADE}
+  .menu-photo img{width:100%; height:100%; object-fit:cover}
+  .menu-facts{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+  .menu-facts li{font-size:11.5px; font-weight:700; letter-spacing:-0.01em; color:var(--gold); background:#fff; border:1px solid #EBDCC6; border-radius:999px; padding:3px 9px; line-height:1.5}
+  .menu-pair{display:flex; align-items:center; gap:12px; margin:0 22px; padding:14px 0 20px; border-top:1px dashed #EFE5D6}
+  .menu-pair img{width:60px; height:60px; border-radius:12px; object-fit:cover; flex:none; box-shadow:var(--shadow-sm)}
+  .menu-pair b{display:block; font-size:14px; font-weight:800; letter-spacing:-0.03em; color:var(--ink)}
+  .menu-pair span{display:block; margin-top:2px; font-size:12.5px; color:var(--ink-3); line-height:1.5}
+  .menu-list{padding:8px 22px 20px; margin:0}
+  .menu-list.has-pair{padding-bottom:8px}
+  .menu-item{display:flex; align-items:baseline; gap:10px; padding:12px 0; border-bottom:1px dashed #EFE5D6}
+  .menu-item:last-child{border-bottom:0; padding-bottom:4px}
+  .menu-item .nm{font-size:15.5px; font-weight:600; color:var(--ink)}
+  .menu-item .sz{
+    font-size:11.5px; font-weight:800; color:var(--ink-2);
+    background:var(--paper-3); border-radius:5px; padding:2px 6px; margin-right:7px;
+    vertical-align:1px;
+  }
+  .menu-item .pr{
+    margin-left:auto; font-size:15.5px; font-weight:700; color:var(--brand);
+    font-variant-numeric:tabular-nums; white-space:nowrap; letter-spacing:-0.01em;
+  }
+  .menu-foot{
+    margin-top:20px; display:flex; gap:10px; align-items:flex-start;
+    font-size:13.5px; color:var(--ink-3); line-height:1.6;
+    background:#FFFCF6; border:1px dashed #E9DCC9; border-radius:12px; padding:14px 16px;
+  }
+  .menu-foot svg{flex:none; margin-top:2px; color:var(--gold-soft)}
+
+  /* 예약 전용 메뉴 안내 (대표 메뉴 섹션) */
+  .menu-reserve{
+    margin-top:16px; background:#FFFCF6; border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow-sm); padding:18px 20px;
+    display:grid; gap:14px; grid-template-columns:1fr;
+  }
+  @media (min-width:760px){ .menu-reserve{grid-template-columns:1fr 1.1fr; align-items:center; gap:20px} }
+  .menu-reserve-head h3{font-size:16px; font-weight:800; letter-spacing:-0.03em; display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+  .menu-reserve-head h3 .tag{font-size:11.5px; font-weight:800; letter-spacing:.06em; color:var(--brand); background:var(--brand-50); border-radius:6px; padding:3px 7px}
+  .menu-reserve-head p{margin-top:4px; font-size:13px; color:var(--ink-3); line-height:1.6}
+  .menu-reserve-items{display:grid; gap:8px; grid-template-columns:1fr; min-width:0}
+  @media (min-width:480px){ .menu-reserve-items{grid-template-columns:1fr 1fr} }
+  .reserve-item{
+    display:flex; align-items:center; gap:8px; min-height:48px; padding:11px 13px;
+    background:#fff; border:1px solid #EAD9CE; border-radius:12px; text-decoration:none;
+    color:var(--ink); transition:background .15s ease, border-color .15s ease;
+  }
+  .reserve-item:hover{background:var(--brand-50); border-color:#E2C4BA}
+  .reserve-item .ri-name{font-size:15px; font-weight:800; letter-spacing:-0.02em; white-space:nowrap}
+  .reserve-item .ri-badge{font-size:11.5px; font-weight:800; color:var(--brand); background:var(--brand-50); border-radius:999px; padding:3px 8px; white-space:nowrap}
+  .reserve-item .ri-go{margin-left:auto; color:var(--ink-3); display:inline-flex; align-items:center; flex:none}
+  .reserve-item svg{flex:none}
+
+  /* ── 매장 안내 / 갤러리 ─────────────────── */
+  .gallery{display:grid; gap:12px; grid-template-columns:1fr}
+  @media (min-width:560px){ .gallery{grid-template-columns:1fr 1fr} }
+  @media (min-width:900px){ .gallery{grid-template-columns:1.1fr .9fr .9fr} }
+  .shot{margin:0; position:relative; border-radius:14px; overflow:hidden; background:var(--paper-3); box-shadow:var(--shadow-sm)}
+  .shot img{width:100%; height:100%; object-fit:cover; aspect-ratio:4/3}
+  .shot figcaption{
+    position:absolute; left:0; right:0; bottom:0;
+    padding:26px 14px 11px; font-size:12.5px; font-weight:600; color:#fff;
+    background:linear-gradient(180deg, rgba(20,12,8,0), rgba(20,12,8,.72));
+  }
+  .shot.is-wide img{aspect-ratio:16/9}
+  .shot.cap-top figcaption{top:0; bottom:auto; padding:11px 14px 26px; background:linear-gradient(0deg, rgba(20,12,8,0), rgba(20,12,8,.7))}
+
+  .store-note{
+    margin-top:22px; display:grid; gap:14px;
+    grid-template-columns:1fr;
+  }
+  @media (min-width:760px){ .store-note{grid-template-columns:1fr 1fr} }
+  .note-card{
+    background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 22px; box-shadow:var(--shadow-sm);
+  }
+  .note-card h3{font-size:16px; font-weight:800; letter-spacing:-0.03em; margin-bottom:8px; display:flex; align-items:center; gap:8px}
+  .note-card h3 svg{color:var(--brand)}
+  .note-card p{font-size:14.5px; color:var(--ink-2); line-height:1.68}
+  .link-inline{display:inline-flex; align-items:center; gap:5px; margin-top:10px; font-size:14px; font-weight:700; color:var(--brand); text-decoration:none; border-bottom:1px solid rgba(163,42,30,.3); padding-bottom:1px}
+  .link-inline:hover{border-bottom-color:var(--brand)}
+
+  /* ── 오시는 길 ─────────────────────────── */
+  #directions{background:var(--paper-2)}
+  .dir-grid{display:grid; gap:22px; grid-template-columns:1fr}
+  @media (min-width:880px){ .dir-grid{grid-template-columns:0.95fr 1fr; gap:28px; align-items:start} }
+  .dir-photos{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  .dir-photos .shot img{aspect-ratio:3/4}
+  .dir-photos .shot figcaption{font-size:11.5px; padding:22px 11px 9px}
+  /* 좁은 화면: 진입로·입구 사진을 한 장씩 크게 */
+  @media (max-width:599px){
+    .dir-photos{grid-template-columns:1fr; gap:10px}
+    .dir-photos .shot img{aspect-ratio:4/3}
+    .dir-photos .shot.is-alley img{object-position:center 65%}
+    .dir-photos .shot.is-entry img{object-position:center 22%}
+  }
+
+  .panel{background:#fff; border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); padding:22px}
+  .panel + .panel{margin-top:14px}
+  .addr{display:flex; gap:10px; align-items:flex-start}
+  .addr .ico{width:36px; height:36px; border-radius:10px; background:var(--brand-50); color:var(--brand); display:grid; place-items:center; flex:none}
+  .addr .txt{font-size:15.5px; font-weight:700; line-height:1.5}
+  .addr .txt small{display:block; font-size:13px; font-weight:500; color:var(--ink-3); margin-top:3px}
+  .addr-actions{display:flex; gap:8px; margin-top:16px; flex-wrap:wrap}
+  .addr-actions .btn{padding:12px 16px; font-size:14px; flex:1 1 auto}
+  .copy-ok{color:#1E7B4B!important; border-color:#BFE3CE!important; background:#F0FAF4!important}
+  .addr-raw{
+    margin:12px 0 0; padding:11px 13px; border-radius:10px;
+    background:var(--paper-2); border:1px dashed #E3D5C2;
+    font-size:13.5px; color:var(--ink); line-height:1.5;
+    -webkit-user-select:text; user-select:text;
+  }
+
+  .steps{counter-reset:step; display:grid; gap:14px; margin-top:4px}
+  .steps li{position:relative; padding-left:38px; font-size:14.5px; color:var(--ink-2); line-height:1.62}
+  .steps li::before{
+    counter-increment:step; content:counter(step);
+    position:absolute; left:0; top:-2px;
+    width:26px; height:26px; border-radius:50%;
+    background:var(--brand); color:#fff; font-size:13px; font-weight:800;
+    display:grid; place-items:center;
+  }
+  .steps li b{color:var(--ink); font-weight:700}
+
+  .park{
+    display:flex; gap:12px; align-items:flex-start;
+    background:linear-gradient(135deg,#FFF8EC,#FDF3E4);
+    border:1px solid #EEDCC0; border-radius:14px; padding:16px 18px;
+  }
+  .park .ico{color:var(--gold-soft); flex:none; margin-top:1px}
+  .park strong{display:block; font-size:15px; font-weight:800; letter-spacing:-0.02em; margin-bottom:3px}
+  .park span{font-size:13.5px; color:var(--ink-2); line-height:1.6}
+
+  .hours{width:100%; border-collapse:collapse; font-size:14.5px}
+  .hours caption{text-align:left; font-size:13px; font-weight:800; letter-spacing:.1em; color:var(--gold); padding-bottom:10px}
+  .hours th{text-align:left; font-weight:600; color:var(--ink-2); padding:9px 0; border-bottom:1px solid #F1E8DA; white-space:nowrap}
+  .hours td{text-align:right; font-weight:700; font-variant-numeric:tabular-nums; padding:9px 0; border-bottom:1px solid #F1E8DA; color:var(--ink)}
+  .hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+  .hours .muted th,.hours .muted td{color:var(--ink-3); font-weight:500}
+  .hours-note{margin-top:12px; font-size:13px; color:var(--ink-3); line-height:1.6}
+  .tel-line{margin-top:16px; display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+  .tel-line .t{font-size:20px; font-weight:800; letter-spacing:-0.02em; color:var(--brand); text-decoration:none; font-variant-numeric:tabular-nums}
+
+  /* ── 배달 안내 ─────────────────────────── */
+  .delivery-card{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow-sm); padding:clamp(22px,4vw,34px);
+    display:grid; gap:22px; grid-template-columns:1fr;
+  }
+  @media (min-width:820px){ .delivery-card{grid-template-columns:1.15fr .85fr; align-items:center; gap:30px} }
+  .apps{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+  .app-chip{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:14px; font-weight:700; color:var(--ink);
+    background:var(--paper-2); border:1px solid var(--line); border-radius:11px; padding:11px 14px;
+  }
+  .app-chip .sw{width:10px; height:10px; border-radius:3px; flex:none}
+  .app-chip .sw.cp{background:#1E7BD6}
+  .app-chip .sw.bm{background:#2DB400}
+  .delivery-side{border-top:1px solid #F1E8DA; padding-top:20px}
+  @media (min-width:820px){ .delivery-side{border-top:0; border-left:1px solid #F1E8DA; padding-top:0; padding-left:30px} }
+  .delivery-side p{font-size:14px; color:var(--ink-2); line-height:1.7}
+  .delivery-side .btn{margin-top:14px; width:100%}
+  .delivery-card.is-highlight{border-color:var(--brand); box-shadow:0 0 0 3px rgba(163,42,30,.16), var(--shadow-md)}
+
+  /* ── 예약하기 ───────────────────────────── */
+  .booking-card{
+    display:grid; gap:22px; grid-template-columns:1fr;
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow-sm); padding:clamp(20px,4vw,30px);
+  }
+  @media (min-width:880px){ .booking-card{grid-template-columns:1.05fr .95fr; align-items:start; gap:28px} }
+  .field{display:flex; flex-direction:column; gap:6px; min-width:0}
+  .field > span{font-size:13px; font-weight:700; color:var(--ink-2); letter-spacing:-0.01em}
+  .field > span em{font-style:normal; font-weight:600; color:var(--ink-3); font-size:11.5px; margin-left:4px}
+  .field input, .field select, .field textarea{
+    width:100%; font:inherit; font-size:15.5px; color:var(--ink);
+    background:#FFFCF6; border:1px solid #E3D5C2; border-radius:11px;
+    padding:12px 13px; min-height:46px;
+  }
+  .field textarea{resize:vertical; min-height:76px; line-height:1.55}
+  .field input:focus, .field select:focus, .field textarea:focus{outline:3px solid var(--gold); outline-offset:1px; border-color:var(--gold-soft)}
+  .field-row{display:grid; gap:12px; grid-template-columns:1fr 1fr; margin-bottom:12px}
+  .booking-form .field{margin-bottom:12px}
+  .booking-form .field-row .field{margin-bottom:0}
+  .field-hint{margin-top:8px; font-size:12.5px; color:var(--ink-3); line-height:1.6}
+
+  /* 예약 한상차림·모임 샘플 카드 */
+  .booking-samples{display:grid; gap:12px; grid-template-columns:1fr; margin:0 0 16px}
+  @media (min-width:760px){ .booking-samples{grid-template-columns:1fr 1fr; gap:16px} }
+  .booking-sample{
+    margin:0; background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow-sm); overflow:hidden;
+    display:grid; grid-template-columns:116px 1fr; align-items:stretch; min-width:0;
+  }
+  .booking-sample img{width:100%; height:100%; aspect-ratio:3/4; object-fit:cover; object-position:center 45%; background:var(--paper-3)}
+  .booking-sample.is-party img{object-position:center 40%}
+  .booking-sample.is-gathering img{object-position:center 64%}
+  .booking-sample figcaption{align-self:center; padding:14px 16px; font-size:13px; color:var(--ink-2); line-height:1.55; word-break:keep-all}
+  .booking-sample figcaption b{font-weight:800; letter-spacing:-0.03em; color:var(--ink); font-size:14.5px}
+  @media (min-width:520px){
+    .booking-sample{grid-template-columns:150px 1fr}
+    .booking-sample figcaption{padding:16px 20px; font-size:13.5px}
+    .booking-sample figcaption b{font-size:15.5px}
+  }
+  @media (min-width:760px){
+    .booking-sample.is-feature{grid-column:1 / -1; grid-template-columns:230px 1fr}
+    .booking-sample.is-feature figcaption{padding:22px 28px; font-size:15px}
+    .booking-sample.is-feature figcaption b{font-size:17px}
+  }
+
+  /* 예약 메뉴 선택 */
+  .bk-menu-field{margin-bottom:12px}
+  .bk-opts{display:grid; gap:8px}
+  .field .bk-opt{display:flex; align-items:flex-start; gap:10px; padding:11px 13px; min-height:48px; border:1px solid #E3D5C2; border-radius:11px; background:#FFFCF6; cursor:pointer}
+  .field .bk-opt input[type="checkbox"]{width:20px; height:20px; min-height:0; padding:0; margin:2px 0 0; flex:none; accent-color:var(--brand); border:0; background:transparent}
+  .bk-opt-t{display:flex; flex-direction:column; gap:2px; font-size:14.5px; font-weight:700; color:var(--ink); line-height:1.4; min-width:0}
+  .bk-opt-t em{font-style:normal; font-size:12px; font-weight:500; color:var(--ink-3); line-height:1.45}
+  .field .bk-opt:has(input:checked){border-color:var(--brand); background:var(--brand-50)}
+  .bk-lead{margin-top:8px; font-size:12.5px; font-weight:600; color:var(--ink-2); background:#FFF8EC; border:1px solid #EEDCC0; border-radius:10px; padding:9px 12px; line-height:1.55}
+  .bk-lead:empty{display:none}
+  .bk-lead.is-warn{color:#8A2117; background:#FDF0EE; border-color:#F0C9C2}
+  .form-error{margin-top:10px; font-size:13.5px; font-weight:700; color:#B3261E}
+  .booking-form .btn{margin-top:14px}
+  .booking-result{
+    background:#FFFCF6; border:1px dashed #E3D5C2; border-radius:14px; padding:18px 18px 16px;
+  }
+  .booking-result h3{font-size:16px; font-weight:800; letter-spacing:-0.03em; margin-bottom:10px}
+  .result-empty{font-size:13.5px; color:var(--ink-3); line-height:1.65}
+  .result-empty b{color:var(--ink-2); font-weight:700}
+  .summary-list{display:grid; grid-template-columns:auto 1fr; gap:7px 12px; font-size:14px}
+  .summary-list dt{color:var(--ink-3); font-weight:600; white-space:nowrap}
+  .summary-list dd{margin:0; color:var(--ink); font-weight:700; word-break:break-word}
+  .result-note{margin-top:12px; font-size:12.5px; color:var(--ink-2); line-height:1.6}
+  .result-actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .result-actions .btn{padding:12px 16px; font-size:14px; flex:1 1 auto}
+  .copy-fallback{
+    margin:10px 0 0; padding:11px 13px; border-radius:10px; background:#fff;
+    border:1px dashed #E3D5C2; font-size:13px; color:var(--ink); line-height:1.55;
+    white-space:pre-wrap; -webkit-user-select:text; user-select:text;
+  }
+
+  /* ── 배달 주문 ─────────────────────────── */
+  #delivery{background:linear-gradient(180deg, var(--paper-2), var(--paper) 70%)}
+  .order-grid{display:grid; gap:16px; grid-template-columns:1fr}
+  @media (min-width:900px){ .order-grid{grid-template-columns:1.05fr .95fr; align-items:start} }
+  .panel-title{font-size:16px; font-weight:800; letter-spacing:-0.03em; margin-bottom:12px}
+  .order-cat{font-size:12.5px; font-weight:800; letter-spacing:.08em; color:var(--gold); margin:0 0 2px}
+  .order-group + .order-group{border-top:1px dashed #EFE5D6; margin-top:10px; padding-top:12px}
+  .order-item{display:flex; align-items:center; gap:10px; padding:10px 0; border-bottom:1px dashed #EFE5D6}
+  .order-item:last-of-type{border-bottom:0}
+  .oi-info{display:flex; flex-direction:column; min-width:0}
+  .oi-name{font-size:15px; font-weight:600; color:var(--ink); line-height:1.4}
+  .oi-name em{font-style:normal; font-size:11.5px; font-weight:800; color:var(--ink-2); background:var(--paper-3); border-radius:5px; padding:2px 6px; margin-left:6px; vertical-align:1px}
+  .oi-price{font-size:14px; font-weight:700; color:var(--brand); font-variant-numeric:tabular-nums}
+  .qty{margin-left:auto; display:flex; align-items:center; gap:4px; flex:none}
+  .qty-btn{
+    width:44px; height:44px; border-radius:12px; border:1px solid #E3D5C2;
+    background:#fff; color:var(--brand); font-size:21px; font-weight:800;
+    display:grid; place-items:center; cursor:pointer; line-height:1; touch-action:manipulation;
+  }
+  .qty-btn:disabled{opacity:.35; cursor:default}
+  .qty-n{min-width:26px; text-align:center; font-size:15px; font-weight:800; font-variant-numeric:tabular-nums}
+  .order-item.has-qty .qty-n{color:var(--brand)}
+  .order-side{display:grid; gap:14px; min-width:0}
+  .order-side .panel + .panel{margin-top:0}
+  .order-menu .field-hint{margin-top:14px; padding-top:12px; border-top:1px dashed #EFE5D6}
+  .btn-block{width:100%; margin-top:12px}
+  .geo-result{
+    margin-top:12px; padding:12px 14px; border-radius:12px; font-size:13.5px; font-weight:600; line-height:1.55;
+    background:var(--paper-2); border:1px solid var(--line); color:var(--ink-2);
+  }
+  .geo-result.ok{background:#F0FAF4; border-color:#BFE3CE; color:#1E6B45}
+  .geo-result.out{background:#FFF4E8; border-color:#F0D9B5; color:#7A4A12}
+  .geo-result.err{background:#FDF0EE; border-color:#F0C9C2; color:#8A2117}
+  .pay-opts{display:grid; gap:8px}
+  .pay-opt{display:flex; align-items:center; gap:10px; padding:11px 13px; min-height:48px; border:1px solid #E3D5C2; border-radius:11px; background:#FFFCF6; font-size:14.5px; font-weight:600; cursor:pointer}
+  .pay-opt input{width:18px; height:18px; accent-color:var(--brand); flex:none}
+  .pay-opt:has(input:checked){border-color:var(--brand); background:var(--brand-50)}
+  .pay-opt em{font-style:normal; font-size:12px; font-weight:500; color:var(--ink-3)}
+  .cash-memo{margin-top:12px}
+  .sum-items{display:grid; gap:6px; font-size:14px}
+  .sum-items li{display:flex; justify-content:space-between; gap:10px}
+  .sum-items .nm{color:var(--ink); font-weight:600}
+  .sum-items .amt{color:var(--ink); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .sum-items .sum-empty{color:var(--ink-3); font-weight:500; font-size:13.5px}
+  .sum-total{display:flex; justify-content:space-between; align-items:baseline; margin-top:12px; padding-top:12px; border-top:2px solid var(--ink); font-size:15px; font-weight:800}
+  .sum-total strong{font-size:20px; color:var(--brand); font-variant-numeric:tabular-nums; letter-spacing:-0.02em}
+  .sum-info{margin-top:10px; display:grid; grid-template-columns:auto 1fr; gap:5px 10px; font-size:13px}
+  .sum-info dt{color:var(--ink-3); font-weight:600; white-space:nowrap}
+  .sum-info dd{margin:0; color:var(--ink-2); font-weight:600; word-break:break-word}
+
+  /* ── 푸터 ─────────────────────────────── */
+  footer{background:#241C17; color:#D9CFC4; padding:44px 0 96px; font-size:13.5px; line-height:1.75}
+  .foot-brand{font-size:17px; font-weight:800; color:#fff; letter-spacing:-0.03em; margin-bottom:10px}
+  .foot-brand span{display:block; font-size:12px; font-weight:500; color:#A79789; letter-spacing:.02em; margin-top:4px}
+  .foot-lines{color:#B9ABA0}
+  .foot-lines b{color:#E8DED5; font-weight:600}
+  .foot-links{display:flex; gap:16px; flex-wrap:wrap; margin-top:16px}
+  .foot-links a{color:#E4D8CD; text-decoration:none; font-weight:600; border-bottom:1px solid rgba(228,216,205,.3); padding-bottom:1px}
+  .foot-links a:hover{color:#fff; border-bottom-color:#fff}
+  .foot-copy{margin-top:22px; font-size:12px; color:#8C7F75}
+  @media (min-width:900px){ footer{padding-bottom:44px} }
+
+  /* ── 모바일 하단 고정 버튼 ──────────────── */
+  .actionbar{
+    position:fixed; left:0; right:0; bottom:0; z-index:60;
+    display:grid; grid-template-columns:1fr 1fr; gap:9px;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(255,253,249,.94);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);
+  }
+  .actionbar .btn{padding:13px 10px; font-size:15px}
+  @media (min-width:900px){ .actionbar{display:none} footer{padding-bottom:44px} }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "대박이네 김치찜과냉면",
+  "description": "강원특별자치도 동해시 동회동의 김치찜·냉면·국밥 전문점. 매장 앞 넓은 무료 주차장.",
+  "servesCuisine": ["한식", "김치찜", "냉면", "국밥"],
+  "telephone": "+82-33-521-9995",
+  "priceRange": "₩₩",
+  "foundingDate": "2023-04-06",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "효자남길 27-3, 1층 106호",
+    "addressLocality": "동해시",
+    "addressRegion": "강원특별자치도",
+    "addressCountry": "KR"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "17:00",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "11:00",
+      "closes": "22:00"
+    }
+  ],
+  "hasMap": "https://map.naver.com/p/entry/place/3842623575",
+  "sameAs": ["https://blog.naver.com/seok1113/224520396387"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip" href="#menu">본문 바로가기</a>
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="#top">대박이네<span class="b-sub">김치찜 &amp; 냉면</span></a>
+    <nav class="head-nav" aria-label="주요 메뉴">
+      <a href="#menu">대표 메뉴</a>
+      <a href="#booking">예약</a>
+      <a href="#store">매장 안내</a>
+      <a href="#directions">오시는 길</a>
+      <a href="#delivery">배달 주문</a>
+    </nav>
+    <a class="head-tel" href="tel:033-521-9995">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      033-521-9995
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ── 히어로 ───────────────────────────── -->
+  <section class="hero" aria-labelledby="hero-title" style="padding:0">
+    <img class="hero-img" src="images/hero.jpg" width="1200" height="675" alt="대박이네 김치찜과냉면 홀 내부 — 흰 커튼과 자작나무, 대리석 테이블" fetchpriority="high" decoding="async">
+    <div class="wrap hero-in">
+      <p class="status" id="status"><span class="dot" aria-hidden="true"></span><span id="statusText">매장 영업시간 확인</span></p>
+      <p class="hero-kicker">동해시 동회동 · 한식</p>
+      <h1 id="hero-title">대박이네 김치찜과냉면<span class="thin">깊은 맛의 김치찜, 살얼음 냉면</span></h1>
+      <p class="hero-sub">동해 동회동에서 2023년 4월부터. 김치와 고기를 넉넉히 끓여 낸 김치찜과 살얼음 육수 냉면을 차려 드립니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:033-521-9995">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          033-521-9995
+        </a>
+        <a class="btn btn-glass" href="https://map.naver.com/p/entry/place/3842623575" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          네이버 지도에서 보기
+        </a>
+      </div>
+      <p class="hero-meta">
+        <span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17V9l2-4h8l2 4v8"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/></svg>
+          매장 앞 넓은 무료 주차장
+        </span>
+        <span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          평일 17:00–22:00 · 주말·공휴일 11:00–22:00
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ── 요약 카드 ─────────────────────────── -->
+  <div class="facts">
+    <div class="wrap">
+      <dl class="facts-card">
+        <div class="fact">
+          <div class="ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17V9l2-4h8l2 4v8"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/></svg>
+          </div>
+          <div><dt>주차</dt><dd>매장 앞 무료 주차<small>골목 안쪽이지만 자리 넉넉합니다</small></dd></div>
+        </div>
+        <div class="fact">
+          <div class="ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </div>
+          <div><dt>영업시간</dt><dd>평일 17:00–22:00<small>토·일·공휴일 11:00–22:00</small></dd></div>
+        </div>
+        <div class="fact">
+          <div class="ico" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          </div>
+          <div><dt>전화</dt><dd><a href="tel:033-521-9995" style="text-decoration:none">033-521-9995</a><small>궁금한 점은 전화로 문의해 주세요</small></dd></div>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <!-- ── 대표 메뉴 ─────────────────────────── -->
+  <section id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Menu</p>
+        <h2 class="sec-title" id="menu-title">대표 메뉴</h2>
+        <p class="sec-desc">김치찜은 30년 경력의 묵은지와 직접 만든 특제육수로 끓여 냅니다. 냉면은 살얼음 육수로 시원하게, 국밥은 HACCP 인증시설에서 직접 만든 진한 육수로 준비합니다.</p>
+      </div>
+
+      <div class="menu-grid">
+
+        <!-- 김치찜 -->
+        <article class="menu-card">
+          <figure class="menu-photo">
+            <img src="images/menu_kimchijjim.jpg" width="600" height="600" alt="묵은지와 삼겹살, 두부를 가득 담아 끓인 대박 삼겹김치찜" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card-head">
+            <h3 class="menu-cat">김치찜 <span class="tag">대표</span></h3>
+            <p class="menu-cat-note">30년 경력의 묵은지와 직접 만든 특제육수로 만든 프리미엄 김치찜</p>
+            <ul class="menu-facts">
+              <li>100% 국내산 배추</li>
+              <li>100% 신안 천일염</li>
+              <li>HACCP 인증</li>
+            </ul>
+          </div>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="nm"><span class="sz">소</span>삼겹 김치찜</span><span class="pr">28,000원</span></li>
+            <li class="menu-item"><span class="nm"><span class="sz">중</span>목살 김치찜</span><span class="pr">39,000원</span></li>
+            <li class="menu-item"><span class="nm"><span class="sz">대</span>반·반 김치찜</span><span class="pr">50,000원</span></li>
+          </ul>
+        </article>
+
+        <!-- 냉면 -->
+        <article class="menu-card">
+          <figure class="menu-photo">
+            <img src="images/menu_naengmyeon.jpg" width="600" height="600" alt="살얼음 육수에 달걀과 오이를 올린 물냉면" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card-head">
+            <h3 class="menu-cat">냉면</h3>
+            <p class="menu-cat-note">살얼음 육수 물냉면과 비빔냉면</p>
+          </div>
+          <ul class="menu-list has-pair">
+            <li class="menu-item"><span class="nm">살얼음 물냉면</span><span class="pr">9,000원</span></li>
+            <li class="menu-item"><span class="nm">비빔냉면</span><span class="pr">9,000원</span></li>
+            <li class="menu-item"><span class="nm">코다리회냉면</span><span class="pr">11,000원</span></li>
+            <li class="menu-item"><span class="nm">참숯목살갈비</span><span class="pr">12,000원</span></li>
+          </ul>
+          <div class="menu-pair">
+            <img src="images/menu_galbi.jpg" width="600" height="600" alt="참숯에 직화로 구운 참숯직화 목살갈비" loading="lazy" decoding="async">
+            <p><b>냉면단짝 · 참숯직화 목살갈비</b><span>가슴속까지 시원한 냉면과 함께 즐겨 보세요.</span></p>
+          </div>
+        </article>
+
+        <!-- 국밥 -->
+        <article class="menu-card">
+          <figure class="menu-photo">
+            <img src="images/menu_gukbap.jpg" width="600" height="600" alt="국밥도감 국밥 4종 — 서울식 순대국밥, 얼큰이 국밥, 전라식 내장국밥, 부산식 돼지국밥" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card-head">
+            <h3 class="menu-cat">국밥</h3>
+            <p class="menu-cat-note">HACCP 인증시설에서 직접 만든 진한 육수</p>
+          </div>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="nm">돼지국밥</span><span class="pr">10,000원</span></li>
+            <li class="menu-item"><span class="nm">순대국밥</span><span class="pr">11,000원</span></li>
+            <li class="menu-item"><span class="nm">내장국밥</span><span class="pr">11,000원</span></li>
+            <li class="menu-item"><span class="nm">살코기국밥</span><span class="pr">11,000원</span></li>
+          </ul>
+        </article>
+
+      </div>
+
+      <!-- 예약 전용 메뉴 -->
+      <div class="menu-reserve" id="reserve-menu">
+        <div class="menu-reserve-head">
+          <h3>예약 전용 메뉴 <span class="tag">예약 필수</span></h3>
+          <p>수육과 생선구이는 미리 예약해 주셔야 준비가 가능합니다. 누르면 예약하기로 이동합니다. 가족 외식·생일파티·소모임 사전 예약 가능 — 가격 문의는 전화(033-521-9995)로 해 주세요.</p>
+        </div>
+        <div class="menu-reserve-items">
+          <a class="reserve-item" href="#booking" data-bk-menu="meat" aria-label="수육 (6시간 전 예약) — 예약하기로 이동">
+            <span class="ri-name">수육</span>
+            <span class="ri-badge">6시간 전 예약</span>
+            <span class="ri-go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="reserve-item" href="#booking" data-bk-menu="fish" aria-label="생선구이 (2시간 전 예약) — 예약하기로 이동">
+            <span class="ri-name">생선구이</span>
+            <span class="ri-badge">2시간 전 예약</span>
+            <span class="ri-go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+      </div>
+
+      <p class="menu-foot">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        <span>가격은 매장 기준입니다. 배달 주문 시 메뉴와 가격, 영업시간은 배달앱에서 확인해 주세요. 메뉴는 재료 사정에 따라 달라질 수 있습니다.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ── 예약하기 ─────────────────────────── -->
+  <section id="booking" aria-labelledby="booking-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Reservation</p>
+        <h2 class="sec-title" id="booking-title">예약하기</h2>
+        <p class="sec-desc">매장 방문 예약을 미리 남겨 주세요. <b>온라인으로 예약이 바로 확정되는 것은 아니며, 전화·문자 접수 후 가게 확인으로 확정됩니다.</b></p>
+        <p class="sec-desc" style="margin-top:6px">가족 외식·생일파티·소모임 사전 예약 가능 — 수육(6시간 전 예약)·생선구이(2시간 전 예약) 같은 예약 전용 메뉴도 함께 신청할 수 있습니다.</p>
+      </div>
+
+      <div class="booking-samples">
+        <figure class="booking-sample is-feature">
+          <img src="images/booking_sample.jpg" width="1000" height="1333" alt="예약 수육 한상차림 예시 — 고체연료 워머와 쌈채소, 깻잎·무쌈, 도토리묵, 밑반찬이 차려진 상차림" loading="lazy" decoding="async">
+          <figcaption><b>예약 한상차림 예시</b> (수육 상차림 · 실제 구성은 당일 재료에 따라 달라질 수 있어요)</figcaption>
+        </figure>
+        <figure class="booking-sample is-party">
+          <img src="images/booking_birthday.jpg" width="900" height="1766" alt="대박이네 흰 커튼과 대리석 테이블에서 생일파티·소모임을 즐기는 모습을 그린 색연필 일러스트" loading="lazy" decoding="async">
+          <figcaption><b>생일파티 · 소모임 예약 환영</b> (단체·기념일 상차림 미리 말씀해 주세요)</figcaption>
+        </figure>
+        <figure class="booking-sample is-gathering">
+          <img src="images/booking_gathering.jpg" width="900" height="1852" alt="햇살 드는 벽돌·커튼 매장에서 지인들과 생선구이·반찬 상차림을 즐기는 따뜻한 AI 일러스트" loading="lazy" decoding="async">
+          <figcaption><b>소모임 · 단체 예약 환영</b> (생선구이 2시간 전 · 수육 6시간 전 예약)</figcaption>
+        </figure>
+      </div>
+
+      <div class="booking-card">
+        <div class="booking-form">
+          <div class="field bk-menu-field">
+            <span id="bkMenuLabel">예약 메뉴 <em>복수 선택 가능</em></span>
+            <div class="bk-opts" role="group" aria-labelledby="bkMenuLabel">
+              <label class="bk-opt">
+                <input type="checkbox" name="bkMenu" value="seat" checked>
+                <span class="bk-opt-t">일반 좌석 예약(현장 주문)<em>지금부터 30분 이후 예약 가능 · 현장에서 메뉴 주문</em></span>
+              </label>
+              <label class="bk-opt">
+                <input type="checkbox" name="bkMenu" value="meat">
+                <span class="bk-opt-t">수육 (6시간 전 예약)<em>최소 6시간 전 예약 필수 · 가격 문의</em></span>
+              </label>
+              <label class="bk-opt">
+                <input type="checkbox" name="bkMenu" value="fish">
+                <span class="bk-opt-t">생선구이 (2시간 전 예약)<em>최소 2시간 전 예약 필수 · 가격 문의</em></span>
+              </label>
+            </div>
+            <p class="bk-lead" id="bkLeadHint" aria-live="polite"></p>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>예약 날짜</span><input type="date" id="bkDate" required></label>
+            <label class="field"><span>시간</span><select id="bkTime" aria-describedby="bkLeadHint bkHoursHint"></select></label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>인원 수</span>
+              <select id="bkParty">
+                <option value="1명">1명</option>
+                <option value="2명">2명</option>
+                <option value="3명">3명</option>
+                <option value="4명" selected>4명</option>
+                <option value="5명">5명</option>
+                <option value="6명">6명</option>
+                <option value="7명">7명</option>
+                <option value="8명">8명</option>
+                <option value="9명">9명</option>
+                <option value="10명">10명</option>
+                <option value="11명 이상 (단체)">11명 이상 (단체)</option>
+              </select>
+            </label>
+            <label class="field"><span>예약자 이름</span><input type="text" id="bkName" autocomplete="name" placeholder="예) 홍길동"></label>
+          </div>
+          <label class="field"><span>연락처</span><input type="tel" id="bkPhone" autocomplete="tel" inputmode="tel" placeholder="예) 010-1234-5678"></label>
+          <label class="field"><span>요청사항 <em>선택</em></span><textarea id="bkMemo" rows="2" placeholder="예) 아기 의자 필요, 조용한 자리 부탁드려요"></textarea></label>
+          <p class="field-hint" id="bkHoursHint">평일 17:00–22:00 · 토·일·공휴일 11:00–22:00(14:00–17:00 재료 준비). 공휴일은 주말 시간표를 따릅니다. 시간은 30분 간격으로 표시되며, 수육(6시간 전)·생선구이(2시간 전)를 선택하면 그 기준 이후 시간부터 표시됩니다.</p>
+          <button class="btn btn-primary" type="button" id="bkMake">예약 요청 정리</button>
+          <p class="form-error" id="bkError" role="alert" hidden></p>
+        </div>
+
+        <div class="booking-result" aria-live="polite">
+          <h3>예약 요청 내용</h3>
+          <p class="result-empty" id="bkEmpty">날짜·시간·인원을 입력하고 <b>예약 요청 정리</b>를 누르면 여기에 정리됩니다.</p>
+          <dl class="summary-list" id="bkSummary" hidden></dl>
+          <p class="result-note" id="bkNote" hidden>온라인으로 예약이 바로 확정되는 것은 아니며, 전화·문자 접수 후 가게 확인으로 확정됩니다. 아래 버튼으로 전화를 걸거나 정리된 내용을 문자로 보내 주세요.</p>
+          <div class="result-actions" id="bkActions" hidden>
+            <a class="btn btn-primary" id="bkCall" href="tel:033-521-9995">전화 바로 걸기</a>
+            <a class="btn btn-line" id="bkSms" href="sms:033-521-9995">문자 보내기</a>
+            <button class="btn btn-line" type="button" id="bkCopy">예약 내용 복사</button>
+          </div>
+          <p class="field-hint" id="bkSmsHint" hidden>문자 앱이 열리지 않으면 ‘예약 내용 복사’로 내용을 복사해 033-521-9995로 보내 주세요.</p>
+          <p class="copy-fallback" id="bkCopyFallback" hidden></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 매장 안내 ─────────────────────────── -->
+  <section id="store" aria-labelledby="store-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Store</p>
+        <h2 class="sec-title" id="store-title">매장 안내</h2>
+        <p class="sec-desc">흰 커튼과 나무 소품으로 단정하게 꾸민 홀입니다. 창가 자리에서는 매장 앞 주차장이 내려다보입니다.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="shot">
+          <img src="images/hall.jpg" width="900" height="675" alt="대박이네 김치찜과냉면 홀 내부 모습" loading="lazy" decoding="async">
+          <figcaption>홀 내부</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/window.jpg" width="900" height="675" alt="창가 좌석과 창밖으로 보이는 매장 앞 주차장" loading="lazy" decoding="async">
+          <figcaption>창가 자리와 매장 앞 주차장</figcaption>
+        </figure>
+        <figure class="shot cap-top">
+          <img src="images/sign.jpg" width="700" height="525" alt="대박이네 김치찜 &amp; 냉면 외벽 간판" loading="lazy" decoding="async">
+          <figcaption>외벽 간판</figcaption>
+        </figure>
+      </div>
+
+      <div class="store-note">
+        <div class="note-card">
+          <h3>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M8 20h8"/><path d="M12 16v4"/></svg>
+            동회동에서 시작한 가게
+          </h3>
+          <p>2023년 4월 동회동에서 문을 열었습니다. 큰길에서 골목 안쪽에 있어 처음 오시는 분은 진입로가 헷갈릴 수 있어, 아래 오시는 길에 사진을 함께 올려 두었습니다.</p>
+        </div>
+        <div class="note-card">
+          <h3>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 8h8M8 12h6"/></svg>
+            매장 소식
+          </h3>
+          <p>네이버 블로그에 매장 사진과 소식을 올리고 있습니다.</p>
+          <a class="link-inline" href="https://blog.naver.com/seok1113/224520396387" target="_blank" rel="noopener">
+            블로그에서 보기
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 오시는 길 ─────────────────────────── -->
+  <section id="directions" aria-labelledby="dir-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Location</p>
+        <h2 class="sec-title" id="dir-title">오시는 길 &amp; 주차 안내</h2>
+        <p class="sec-desc">큰길에서 <b>레노마홈 동해효자남길점</b> 옆 골목으로 들어오시면 됩니다. 바닥에 표시된 <b>IN</b> 화살표를 따라 오세요.</p>
+      </div>
+
+      <div class="dir-grid">
+        <div class="dir-photos">
+          <figure class="shot is-alley">
+            <img src="images/alley.jpg" width="900" height="1200" alt="레노마홈 옆 골목 진입로, 바닥에 IN 화살표가 표시되어 있다" loading="lazy" decoding="async">
+            <figcaption>바닥 <b>IN</b> 표시를 따라 진입</figcaption>
+          </figure>
+          <figure class="shot is-entry">
+            <img src="images/entrance.jpg" width="700" height="909" alt="매장 입구의 원형 간판과 바로 앞 주차 공간" loading="lazy" decoding="async">
+            <figcaption>입구 원형 간판</figcaption>
+          </figure>
+        </div>
+
+        <div>
+          <div class="panel">
+            <div class="addr">
+              <div class="ico" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="txt">
+                강원특별자치도 동해시 효자남길 27-3, 1층 106호
+                <small>동회동 · 대박이네 김치찜과냉면</small>
+              </div>
+            </div>
+            <div class="addr-actions">
+              <button class="btn btn-line" type="button" id="copyAddr" data-addr="강원특별자치도 동해시 효자남길 27-3, 1층 106호">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+                <span id="copyAddrLabel">주소 복사</span>
+              </button>
+              <a class="btn btn-line" href="https://map.naver.com/p/entry/place/3842623575" target="_blank" rel="noopener">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                네이버 지도
+              </a>
+            </div>
+            <p class="addr-raw" id="addrRaw" hidden>강원특별자치도 동해시 효자남길 27-3, 1층 106호</p>
+
+            <ol class="steps" style="margin-top:22px">
+              <li><b>큰길에서 레노마홈 옆 골목으로</b> 진입합니다. 골목 입구 바닥의 <b>IN</b> 화살표가 이정표입니다.</li>
+              <li>골목 안쪽 <b>1층 106호</b>가 매장입니다. 입구 위 원형 간판을 찾으시면 됩니다.</li>
+              <li>매장 바로 앞이 <b>넓은 무료 주차장</b>입니다. 차로 오시면 주차 걱정 없습니다.</li>
+            </ol>
+          </div>
+
+          <div class="panel">
+            <div class="park">
+              <span class="ico" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17V9l2-4h8l2 4v8"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/></svg>
+              </span>
+              <div>
+                <strong>매장 앞 넓은 무료 주차장</strong>
+                <span>가게가 골목 안쪽이지만 주차 공간이 넓어 편하게 주차하실 수 있습니다.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <table class="hours">
+              <caption>영업시간</caption>
+              <tbody>
+                <tr><th scope="row">월 ~ 금</th><td>17:00 – 22:00</td></tr>
+                <tr><th scope="row">토 · 일 · 공휴일</th><td>11:00 – 22:00</td></tr>
+                <tr class="muted"><th scope="row">재료 준비</th><td>14:00 – 17:00</td></tr>
+              </tbody>
+            </table>
+            <p class="hours-note">재료 준비 시간(14:00–17:00)은 토·일·공휴일에 해당합니다. 배달 주문 시간은 배달앱에서 확인해 주세요.</p>
+            <div class="tel-line">
+              <span style="font-size:13px; font-weight:700; color:var(--ink-3)">전화</span>
+              <a class="t" href="tel:033-521-9995">033-521-9995</a>
+              <a class="btn btn-line" href="tel:033-521-9995" style="padding:9px 14px; font-size:13.5px">전화 걸기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 배달 주문 ─────────────────────────── -->
+  <section id="delivery" aria-labelledby="del-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Delivery</p>
+        <h2 class="sec-title" id="del-title">배달 주문 · 반경 1.5km 무료배달</h2>
+        <p class="sec-desc">메뉴를 담고 배달 주소와 결제 방법을 정한 뒤 <b>문자</b>나 <b>전화</b>로 주문해 주세요. 매장에서 직선거리 1.5km 이내는 무료배달입니다.</p>
+      </div>
+
+      <div class="order-grid">
+        <!-- 메뉴 담기 -->
+        <div class="panel order-menu" aria-label="배달 메뉴 담기">
+          <h3 class="panel-title">메뉴 담기</h3>
+
+          <div class="order-group">
+            <p class="order-cat">김치찜</p>
+            <div class="order-item" data-id="k1" data-name="삼겹 김치찜 (소)" data-price="28000">
+              <div class="oi-info"><span class="oi-name">삼겹 김치찜 <em>소</em></span><span class="oi-price">28,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="삼겹 김치찜 소 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="삼겹 김치찜 소 수량 담기">+</button>
+              </div>
+            </div>
+            <div class="order-item" data-id="k2" data-name="목살 김치찜 (중)" data-price="39000">
+              <div class="oi-info"><span class="oi-name">목살 김치찜 <em>중</em></span><span class="oi-price">39,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="목살 김치찜 중 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="목살 김치찜 중 수량 담기">+</button>
+              </div>
+            </div>
+            <div class="order-item" data-id="k3" data-name="반·반 김치찜 (대)" data-price="50000">
+              <div class="oi-info"><span class="oi-name">반·반 김치찜 <em>대</em></span><span class="oi-price">50,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="반반 김치찜 대 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="반반 김치찜 대 수량 담기">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-group">
+            <p class="order-cat">냉면</p>
+            <div class="order-item" data-id="n1" data-name="살얼음 물냉면" data-price="9000">
+              <div class="oi-info"><span class="oi-name">살얼음 물냉면</span><span class="oi-price">9,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="살얼음 물냉면 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="살얼음 물냉면 수량 담기">+</button>
+              </div>
+            </div>
+            <div class="order-item" data-id="n2" data-name="비빔냉면" data-price="9000">
+              <div class="oi-info"><span class="oi-name">비빔냉면</span><span class="oi-price">9,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="비빔냉면 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="비빔냉면 수량 담기">+</button>
+              </div>
+            </div>
+            <div class="order-item" data-id="n3" data-name="코다리회냉면" data-price="11000">
+              <div class="oi-info"><span class="oi-name">코다리회냉면</span><span class="oi-price">11,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="코다리회냉면 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="코다리회냉면 수량 담기">+</button>
+              </div>
+            </div>
+            <div class="order-item" data-id="n4" data-name="참숯목살갈비" data-price="12000">
+              <div class="oi-info"><span class="oi-name">참숯목살갈비</span><span class="oi-price">12,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="참숯목살갈비 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="참숯목살갈비 수량 담기">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-group">
+            <p class="order-cat">국밥</p>
+            <div class="order-item" data-id="g1" data-name="돼지국밥" data-price="10000">
+              <div class="oi-info"><span class="oi-name">돼지국밥</span><span class="oi-price">10,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="돼지국밥 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="돼지국밥 수량 담기">+</button>
+              </div>
+            </div>
+            <div class="order-item" data-id="g2" data-name="순대국밥" data-price="11000">
+              <div class="oi-info"><span class="oi-name">순대국밥</span><span class="oi-price">11,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="순대국밥 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="순대국밥 수량 담기">+</button>
+              </div>
+            </div>
+            <div class="order-item" data-id="g3" data-name="내장국밥" data-price="11000">
+              <div class="oi-info"><span class="oi-name">내장국밥</span><span class="oi-price">11,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="내장국밥 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="내장국밥 수량 담기">+</button>
+              </div>
+            </div>
+            <div class="order-item" data-id="g4" data-name="살코기국밥" data-price="11000">
+              <div class="oi-info"><span class="oi-name">살코기국밥</span><span class="oi-price">11,000원</span></div>
+              <div class="qty">
+                <button type="button" class="qty-btn qty-minus" aria-label="살코기국밥 수량 빼기" disabled>−</button>
+                <span class="qty-n" aria-live="polite">0</span>
+                <button type="button" class="qty-btn qty-plus" aria-label="살코기국밥 수량 담기">+</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="field-hint">가격은 매장 기준입니다. 실제 주문은 전화·문자로 접수한 뒤 가게 확인으로 확정되며, 배달 주문 시 메뉴·가격은 전화나 배달앱에서 다시 확인해 주세요.</p>
+        </div>
+
+        <!-- 주소 · 결제 · 주문 요약 -->
+        <div class="order-side">
+          <div class="panel">
+            <h3 class="panel-title">배달 주소 · 무료배달 확인</h3>
+            <label class="field"><span>배달 주소</span><input type="text" id="dlAddr" autocomplete="street-address" placeholder="예) 동해시 동회동 효자남길 27-3, ○○아파트 101동 202호"></label>
+            <button type="button" class="btn btn-line btn-block" id="geoBtn">내 위치로 1.5km 거리 확인</button>
+            <p class="geo-result" id="geoResult" hidden aria-live="polite"></p>
+            <p class="field-hint">주소만으로는 자동으로 거리를 잴 수 없습니다. 위 버튼을 누르면 현재 위치에서 매장까지의 직선거리로 1.5km 이내인지 확인합니다(기기 위치 권한 허용 필요). 1.5km 밖은 배달앱(쿠팡이츠·배달의민족) 또는 전화 문의로 안내드립니다.</p>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">결제 방법</h3>
+            <div class="pay-opts" role="radiogroup" aria-label="결제 방법">
+              <label class="pay-opt"><input type="radio" name="pay" value="만나서 카드 결제" checked><span>만나서 카드 결제</span></label>
+              <label class="pay-opt"><input type="radio" name="pay" value="만나서 현금 결제"><span>만나서 현금 결제</span></label>
+            </div>
+            <div class="cash-memo" id="cashMemoWrap" hidden>
+              <label class="field"><span>현금 결제 메모 <em>선택</em></span><input type="text" id="dlCashMemo" placeholder="예) 현금영수증 발급, 거스름돈 필요"></label>
+            </div>
+            <p class="field-hint">온라인 결제는 지원하지 않으며, 대면 결제만 가능합니다.</p>
+          </div>
+
+          <div class="panel order-summary" aria-live="polite">
+            <h3 class="panel-title">주문 내용</h3>
+            <ul class="sum-items" id="sumItems"><li class="sum-empty">아직 담은 메뉴가 없습니다. 위 메뉴에서 + 버튼으로 담아 주세요.</li></ul>
+            <p class="sum-total"><span>총 주문 금액</span><strong id="sumTotal">0원</strong></p>
+            <dl class="sum-info" id="sumInfo"></dl>
+            <div class="result-actions">
+              <a class="btn btn-primary" id="dlSms" href="sms:033-521-9995">문자로 주문하기</a>
+              <a class="btn btn-line" id="dlCall" href="tel:033-521-9995">전화 걸기</a>
+              <button class="btn btn-line" type="button" id="dlCopy">주문서 복사</button>
+            </div>
+            <p class="form-error" id="dlHint" role="alert" hidden></p>
+            <p class="field-hint">문자 앱이 열리지 않으면 ‘주문서 복사’로 내용을 복사해 033-521-9995로 보내 주세요.</p>
+            <p class="copy-fallback" id="dlCopyFallback" hidden></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="delivery-card" style="margin-top:16px">
+        <div>
+          <p style="font-size:15.5px; color:var(--ink-2); line-height:1.75">
+            배달앱에서도 주문하실 수 있습니다. <b style="color:var(--ink)">쿠팡이츠</b>와 <b style="color:var(--ink)">배달의민족</b>에서 <b style="color:var(--ink)">‘대박이네 김치찜’</b>을 검색해 주세요.
+            반경 1.5km 밖은 배달앱 또는 전화 문의를 이용해 주세요. 배달 가능 지역과 최소 주문 금액, 영업시간은 앱에서 확인하실 수 있습니다.
+          </p>
+          <div class="apps">
+            <span class="app-chip"><span class="sw cp" aria-hidden="true"></span>쿠팡이츠</span>
+            <span class="app-chip"><span class="sw bm" aria-hidden="true"></span>배달의민족</span>
+          </div>
+        </div>
+        <div class="delivery-side">
+          <p>전화로 문의하시면 가장 빠릅니다.</p>
+          <a class="btn btn-primary" href="tel:033-521-9995">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            033-521-9995
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-brand">대박이네 김치찜과냉면<span>김치찜 &amp; 냉면 · 동해시 동회동</span></p>
+    <p class="foot-lines">
+      <b>대표</b> 김기석 &nbsp;·&nbsp; <b>사업자등록번호</b> 875-37-01151<br>
+      강원특별자치도 동해시 효자남길 27-3, 1층 106호 (동회동)<br>
+      <b>전화</b> <a href="tel:033-521-9995" style="color:inherit; text-decoration:none">033-521-9995</a>
+    </p>
+    <div class="foot-links">
+      <a href="https://map.naver.com/p/entry/place/3842623575" target="_blank" rel="noopener">네이버 지도</a>
+      <a href="https://blog.naver.com/seok1113/224520396387" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="tel:033-521-9995">전화 걸기</a>
+    </div>
+    <p class="foot-copy">© <span id="year">2026</span> 대박이네 김치찜과냉면. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="actionbar" role="group" aria-label="빠른 연결">
+  <a class="btn btn-primary" href="tel:033-521-9995">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    전화 걸기
+  </a>
+  <a class="btn btn-line" href="https://map.naver.com/p/entry/place/3842623575" target="_blank" rel="noopener">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    네이버 지도
+  </a>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ── 1. 지금 영업 중 표시 (한국 시간 기준) ───────────────
+     월~금 17:00–22:00 / 토·일·공휴일 11:00–22:00 (14:00–17:00 재료 준비)
+     공휴일 여부는 알 수 없어 토·일 시간표를 그대로 적용합니다. */
+  var HOURS = {
+    weekday: { open: 17 * 60, close: 22 * 60, breakStart: null, breakEnd: null },
+    weekend: { open: 11 * 60, close: 22 * 60, breakStart: 14 * 60, breakEnd: 17 * 60 }
+  };
+  var DAY_NAME = ["일", "월", "화", "수", "목", "금", "토"];
+
+  function kstNow() {
+    var parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Seoul", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false
+    }).formatToParts(new Date());
+    var map = {};
+    parts.forEach(function (p) { map[p.type] = p.value; });
+    var days = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    var hour = parseInt(map.hour, 10) % 24;
+    return { day: days[map.weekday], minutes: hour * 60 + parseInt(map.minute, 10) };
+  }
+
+  function fmt(minutes) {
+    var h = Math.floor(minutes / 60), m = minutes % 60;
+    return (h < 10 ? "0" + h : h) + ":" + (m < 10 ? "0" + m : m);
+  }
+
+  function nextOpening(day) {
+    for (var i = 1; i <= 7; i++) {
+      var d = (day + i) % 7;
+      var table = (d === 0 || d === 6) ? HOURS.weekend : HOURS.weekday;
+      return { label: (i === 1 ? "내일" : DAY_NAME[d] + "요일") + " " + fmt(table.open), day: d };
+    }
+  }
+
+  function renderStatus() {
+    var el = document.getElementById("status");
+    var tx = document.getElementById("statusText");
+    if (!el || !tx) return;
+    var now = kstNow();
+    var isWeekend = (now.day === 0 || now.day === 6);
+    var t = isWeekend ? HOURS.weekend : HOURS.weekday;
+    var m = now.minutes, state, text;
+
+    if (m >= t.open && m < t.close) {
+      if (t.breakStart !== null && m >= t.breakStart && m < t.breakEnd) {
+        state = "is-break";
+        text = "재료 준비 시간 · " + fmt(t.breakEnd) + "에 다시 엽니다";
+      } else {
+        state = "is-open";
+        var closes = (t.breakStart !== null && m < t.breakStart) ? t.breakStart : t.close;
+        text = "지금 영업 중 · " + fmt(closes) + "까지";
+      }
+    } else if (m < t.open) {
+      state = "is-closed";
+      text = "영업 전 · 오늘 " + fmt(t.open) + "에 문을 엽니다";
+    } else {
+      state = "is-closed";
+      text = "영업 종료 · " + nextOpening(now.day).label + " 오픈";
+    }
+
+    el.className = "status " + state;
+    tx.textContent = text;
+  }
+  renderStatus();
+  setInterval(renderStatus, 60000);
+
+  /* ── 2. 주소 복사 ──────────────────────────────────── */
+  var copyBtn = document.getElementById("copyAddr");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var addr = copyBtn.getAttribute("data-addr");
+      var label = document.getElementById("copyAddrLabel");
+      var done = function () {
+        label.textContent = "복사했습니다";
+        copyBtn.classList.add("copy-ok");
+        setTimeout(function () {
+          label.textContent = "주소 복사";
+          copyBtn.classList.remove("copy-ok");
+        }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(addr).then(done, function () { showRawAddr(); });
+      } else if (!legacyCopy(addr, done)) {
+        showRawAddr();
+      }
+    });
+  }
+
+  // 복사가 막힌 화면(앱 내 미니앱 등)에서는 주소를 그대로 보여 주고 선택해 준다.
+  function showRawAddr() {
+    var raw = document.getElementById("addrRaw");
+    var label = document.getElementById("copyAddrLabel");
+    if (!raw) return;
+    raw.hidden = false;
+    if (label) label.textContent = "아래 주소를 길게 눌러 복사";
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(raw);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) { /* 선택은 되지 않아도 주소는 보인다 */ }
+  }
+
+  function legacyCopy(text, done) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    if (ok) done();
+    return ok;
+  }
+
+  /* ── 3. 글자 복사 도우미 ───────────────────────────── */
+  function copyText(text, done, fail) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () {
+        if (legacyCopy(text, done)) return;
+        if (fail) fail();
+      });
+      return;
+    }
+    // 클립보드 API가 없는 화면(앱 내 미니앱 등)에서는 선택해서 복사할 수 있게 내용을 그대로 보여 준다.
+    legacyCopy(text, function () {});
+    if (fail) fail();
+  }
+
+  function selectNode(el) {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) { /* 선택은 되지 않아도 내용은 보인다 */ }
+  }
+
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function ymdStr(y, m, d) { return y + "-" + pad2(m) + "-" + pad2(d); }
+  function kstYMD() {
+    var p = {};
+    new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    return { y: parseInt(p.year, 10), m: parseInt(p.month, 10), d: parseInt(p.day, 10) };
+  }
+  function timeToMin(s) {
+    var m = /^(\d{2}):(\d{2})$/.exec(s || "");
+    return m ? parseInt(m[1], 10) * 60 + parseInt(m[2], 10) : null;
+  }
+
+  var PHONE_SMS = "sms:033-521-9995";
+
+  /* ── 4. 예약하기 ────────────────────────────────────── */
+  var bkDate = document.getElementById("bkDate");
+  var bkTime = document.getElementById("bkTime");
+  var bkParty = document.getElementById("bkParty");
+  var bkName = document.getElementById("bkName");
+  var bkPhone = document.getElementById("bkPhone");
+  var bkMemo = document.getElementById("bkMemo");
+  var bkMake = document.getElementById("bkMake");
+  var bkError = document.getElementById("bkError");
+  var bkEmpty = document.getElementById("bkEmpty");
+  var bkSummary = document.getElementById("bkSummary");
+  var bkNote = document.getElementById("bkNote");
+  var bkActions = document.getElementById("bkActions");
+  var bkSmsHint = document.getElementById("bkSmsHint");
+  var bkSms = document.getElementById("bkSms");
+  var bkCopy = document.getElementById("bkCopy");
+  var bkCopyFallback = document.getElementById("bkCopyFallback");
+  var bkLeadHint = document.getElementById("bkLeadHint");
+  var bkMenuInputs = Array.prototype.slice.call(document.querySelectorAll('input[name="bkMenu"]'));
+  var bkText = "";
+
+  // 예약 메뉴별 최소 예약 시간(분): 일반 좌석 30분 · 생선구이 2시간 · 수육 6시간.
+  // 여러 개를 고르면 그중 가장 긴 기준을 적용한다 (수육+생선구이 → 6시간).
+  var BK_MENUS = {
+    seat: { label: "일반 좌석 예약(현장 주문)", lead: 30 },
+    meat: { label: "수육 (6시간 전 예약)", lead: 360 },
+    fish: { label: "생선구이 (2시간 전 예약)", lead: 120 }
+  };
+  var BK_MENU_ORDER = ["seat", "meat", "fish"];
+
+  function selectedBookingMenus() {
+    var out = [];
+    BK_MENU_ORDER.forEach(function (k) {
+      for (var i = 0; i < bkMenuInputs.length; i++) {
+        if (bkMenuInputs[i].value === k && bkMenuInputs[i].checked) { out.push(k); break; }
+      }
+    });
+    return out;
+  }
+
+  function bookingLeadMinutes(sel) {
+    sel = sel || selectedBookingMenus();
+    if (!sel.length) return null;
+    var lead = 0;
+    sel.forEach(function (k) { if (BK_MENUS[k] && BK_MENUS[k].lead > lead) lead = BK_MENUS[k].lead; });
+    return lead;
+  }
+
+  function leadKorean(lead) {
+    if (lead === 360) return "6시간";
+    if (lead === 120) return "2시간";
+    return "30분";
+  }
+
+  function bookingMenuLabel(sel) {
+    return sel.map(function (k) { return BK_MENUS[k].label; }).join(" · ");
+  }
+
+  function bookingAdvanceNotice(sel) {
+    var meat = sel.indexOf("meat") !== -1;
+    var fish = sel.indexOf("fish") !== -1;
+    if (meat && fish) return "수육은 6시간 전, 생선구이는 2시간 전 예약이 필수입니다. 함께 예약하면 더 긴 기준인 6시간 전까지 예약해야 합니다.";
+    if (meat) return "수육은 예약 시간 6시간 전까지 예약해야 합니다.";
+    if (fish) return "생선구이는 예약 시간 2시간 전까지 예약해야 합니다.";
+    return "일반 좌석 예약(현장 주문)이며, 예약 시간 30분 전까지 신청할 수 있습니다.";
+  }
+
+  function dateLongLabel(dateStr) {
+    var p = dateStr.split("-");
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return p[0] + "년 " + (+p[1]) + "월 " + (+p[2]) + "일 (" + DAY_NAME[d.getDay()] + ")";
+  }
+
+  // 예약 가능 시간: 영업시간 표(HOURS)에서 30분 간격으로 만들고, 재료 준비 시간은 뺀다.
+  // 오늘은 지금부터 lead분 뒤 이후 시간만 남긴다. 공휴일은 주말 시간표를 따른다.
+  function slotsForDay(day, dateStr, lead) {
+    var t = (day === 0 || day === 6) ? HOURS.weekend : HOURS.weekday;
+    var ranges = [];
+    if (t.breakStart !== null && t.breakStart > t.open) {
+      ranges.push([t.open, t.breakStart]);
+      ranges.push([t.breakEnd, t.close]);
+    } else {
+      ranges.push([t.open, t.close]);
+    }
+    var today = kstYMD();
+    var todayStr = ymdStr(today.y, today.m, today.d);
+    var nowMin = kstNow().minutes;
+    var gap = (lead === undefined || lead === null) ? 30 : lead;
+    var out = [];
+    ranges.forEach(function (r) {
+      for (var x = r[0]; x <= r[1] - 30; x += 30) {
+        if (dateStr === todayStr && x < nowMin + gap) continue;
+        out.push(x);
+      }
+    });
+    return out;
+  }
+
+  // 선택한 메뉴 기준으로 가장 빠른 예약 가능 시간을 찾는다 (오늘 → 최대 14일 뒤까지).
+  function earliestBookingSlot(lead) {
+    var t = kstYMD();
+    for (var i = 0; i < 14; i++) {
+      var d = new Date(t.y, t.m - 1, t.d + i, 12);
+      var ds = ymdStr(d.getFullYear(), d.getMonth() + 1, d.getDate());
+      var slots = slotsForDay(d.getDay(), ds, lead);
+      if (slots.length) {
+        var label = i === 0 ? "오늘" : (i === 1 ? "내일" : (d.getMonth() + 1) + "월 " + d.getDate() + "일 (" + DAY_NAME[d.getDay()] + ")");
+        return { dateStr: ds, minutes: slots[0], offset: i, label: label + " " + fmt(slots[0]) };
+      }
+    }
+    return null;
+  }
+
+  var bkJumpNote = "";
+
+  function fillBkTimes() {
+    if (!bkTime || !bkDate) return;
+    var val = bkDate.value;
+    var prev = bkTime.value;
+    var lead = bookingLeadMinutes();
+    bkJumpNote = "";
+    bkTime.innerHTML = "";
+    if (!val) { bkTime.disabled = false; return; }
+    if (lead === null) {
+      var noMenu = document.createElement("option");
+      noMenu.value = "";
+      noMenu.textContent = "예약 메뉴를 먼저 선택해 주세요";
+      bkTime.appendChild(noMenu);
+      bkTime.disabled = true;
+      return;
+    }
+    bkTime.disabled = false;
+    var today = kstYMD();
+    var todayStr = ymdStr(today.y, today.m, today.d);
+    var p = val.split("-");
+    var day = new Date(+p[0], +p[1] - 1, +p[2]).getDay();
+    var slots = slotsForDay(day, val, lead);
+    // 오늘 날짜인데 선택한 메뉴의 최소 예약 시간을 맞출 수 없으면
+    // 가장 빠른 예약 가능 날짜로 날짜를 옮기고 안내 문구를 남긴다.
+    if (!slots.length && val === todayStr) {
+      var e = earliestBookingSlot(lead);
+      if (e && e.offset > 0) {
+        bkDate.value = e.dateStr;
+        bkJumpNote = "오늘은 선택한 메뉴의 최소 예약 시간(" + leadKorean(lead) + " 전)을 맞출 수 없어 가장 빠른 날짜(" + dateLongLabel(e.dateStr) + ")로 날짜를 바꿨습니다.";
+        val = e.dateStr;
+        prev = "";
+        var p2 = val.split("-");
+        day = new Date(+p2[0], +p2[1] - 1, +p2[2]).getDay();
+        slots = slotsForDay(day, val, lead);
+      }
+    }
+    if (!slots.length) {
+      var none = document.createElement("option");
+      none.value = "";
+      none.textContent = val === todayStr
+        ? "오늘은 선택한 메뉴의 예약 가능 시간이 없습니다 — 다른 날짜를 선택해 주세요"
+        : "남은 예약 시간이 없습니다 — 다른 날짜를 선택해 주세요";
+      bkTime.appendChild(none);
+      return;
+    }
+    slots.forEach(function (t) {
+      var o = document.createElement("option");
+      o.value = fmt(t);
+      o.textContent = fmt(t);
+      bkTime.appendChild(o);
+    });
+    var want = null;
+    if (prev) {
+      var pm = timeToMin(prev);
+      if (pm !== null && slots.indexOf(pm) !== -1) want = prev;
+    }
+    if (!want) {
+      var target = (day === 0 || day === 6) ? 12 * 60 : 18 * 60;
+      var found = null;
+      for (var i = 0; i < slots.length; i++) { if (slots[i] >= target) { found = slots[i]; break; } }
+      want = fmt(found !== null ? found : slots[0]);
+    }
+    bkTime.value = want;
+  }
+
+  function updateLeadHint() {
+    if (!bkLeadHint) return;
+    var sel = selectedBookingMenus();
+    var text, warn = false;
+    if (!sel.length) {
+      text = "예약 메뉴를 하나 이상 선택해 주세요.";
+      warn = true;
+    } else {
+      var lead = bookingLeadMinutes(sel);
+      var hasMeat = sel.indexOf("meat") !== -1;
+      var hasFish = sel.indexOf("fish") !== -1;
+      if (hasMeat && hasFish) {
+        text = "수육(6시간 전)과 생선구이(2시간 전)를 함께 선택해 더 긴 기준인 6시간 이후 시간만 예약할 수 있습니다.";
+      } else if (hasMeat) {
+        text = "수육은 최소 6시간 전 예약이 필수라 지금부터 6시간 이후 시간만 예약할 수 있습니다.";
+      } else if (hasFish) {
+        text = "생선구이는 최소 2시간 전 예약이 필수라 지금부터 2시간 이후 시간만 예약할 수 있습니다.";
+      } else {
+        text = "일반 좌석 예약은 지금부터 30분 이후 시간부터 예약할 수 있습니다.";
+      }
+      var e = earliestBookingSlot(lead);
+      if (e) text += " 가장 빠른 예약 시간은 " + e.label + "입니다.";
+      if (bkJumpNote) {
+        text = bkJumpNote + " " + text;
+        warn = true;
+      }
+    }
+    bkLeadHint.textContent = text;
+    bkLeadHint.classList.toggle("is-warn", warn);
+  }
+
+  function refreshBookingTimeUI() {
+    fillBkTimes();
+    updateLeadHint();
+  }
+
+  if (bkDate && bkTime) {
+    var todayYMD = kstYMD();
+    var todayStr = ymdStr(todayYMD.y, todayYMD.m, todayYMD.d);
+    bkDate.min = todayStr;
+    var todayDay = new Date(todayYMD.y, todayYMD.m - 1, todayYMD.d).getDay();
+    if (slotsForDay(todayDay, todayStr, bookingLeadMinutes() || 30).length) {
+      bkDate.value = todayStr;
+    } else {
+      var tmr = new Date(todayYMD.y, todayYMD.m - 1, todayYMD.d + 1);
+      bkDate.value = ymdStr(tmr.getFullYear(), tmr.getMonth() + 1, tmr.getDate());
+    }
+    refreshBookingTimeUI();
+    bkDate.addEventListener("change", refreshBookingTimeUI);
+    bkMenuInputs.forEach(function (cb) { cb.addEventListener("change", refreshBookingTimeUI); });
+  }
+
+  // 대표 메뉴 섹션의 '예약 전용 메뉴'(수육·생선구이)를 누르면 해당 메뉴를 체크하고 예약하기로 이동한다.
+  Array.prototype.forEach.call(document.querySelectorAll(".reserve-item[data-bk-menu]"), function (link) {
+    link.addEventListener("click", function () {
+      var key = link.getAttribute("data-bk-menu");
+      var cb = null;
+      bkMenuInputs.forEach(function (x) { if (x.value === key) cb = x; });
+      if (cb && !cb.checked) cb.checked = true;
+      refreshBookingTimeUI();
+    });
+  });
+
+  if (bkMake) {
+    bkMake.addEventListener("click", function () {
+      bkError.hidden = true;
+      var dateVal = bkDate.value;
+      var timeVal = bkTime.value;
+      var name = bkName.value.trim();
+      var phone = bkPhone.value.trim();
+      var memo = bkMemo.value.trim();
+      var party = bkParty.value;
+      var digits = phone.replace(/\D/g, "");
+      var sel = selectedBookingMenus();
+      var lead = bookingLeadMinutes(sel);
+      var nowYMD = kstYMD();
+      var nowStr = ymdStr(nowYMD.y, nowYMD.m, nowYMD.d);
+      var nowMin = kstNow().minutes;
+      var msg = "";
+      var focusEl = null;
+      if (!sel.length) { msg = "예약 메뉴를 하나 이상 선택해 주세요."; focusEl = bkMenuInputs[0]; }
+      else if (!dateVal) { msg = "예약 날짜를 선택해 주세요."; focusEl = bkDate; }
+      else if (dateVal < nowStr) { msg = "지난 날짜는 예약할 수 없습니다. 오늘 이후 날짜를 선택해 주세요."; focusEl = bkDate; }
+      else if (!timeVal) {
+        var pd0 = dateVal.split("-");
+        var d0 = new Date(+pd0[0], +pd0[1] - 1, +pd0[2]).getDay();
+        if (dateVal === nowStr && !slotsForDay(d0, dateVal, lead).length) {
+          msg = "선택한 메뉴는 최소 " + leadKorean(lead) + " 전 예약이 필요해 오늘은 예약 가능한 시간이 없습니다. 다른 날짜를 선택해 주세요.";
+        } else {
+          msg = "예약 시간을 선택해 주세요. 선택한 날짜에 남은 시간이 없으면 다른 날짜를 골라 주세요.";
+        }
+        focusEl = bkTime;
+      }
+      else if (!name) { msg = "예약자 이름을 입력해 주세요."; focusEl = bkName; }
+      else if (digits.length < 9 || digits.length > 11) { msg = "연락처를 정확히 입력해 주세요. (예: 010-1234-5678)"; focusEl = bkPhone; }
+      else if (dateVal === nowStr) {
+        var tm = timeToMin(timeVal);
+        if (tm !== null && tm < nowMin + lead) {
+          var pdt = dateVal.split("-");
+          var dd = new Date(+pdt[0], +pdt[1] - 1, +pdt[2]).getDay();
+          var sl = slotsForDay(dd, dateVal, lead);
+          msg = "선택한 메뉴는 최소 " + leadKorean(lead) + " 전 예약이 필요합니다. " +
+                (sl.length ? "지금 기준 예약 가능한 시간은 " + fmt(sl[0]) + "부터입니다. " : "오늘은 남은 시간이 없습니다. ") +
+                "예약 시간을 다시 선택해 주세요.";
+          focusEl = bkTime;
+        }
+      }
+      if (msg) {
+        bkError.textContent = msg;
+        bkError.hidden = false;
+        if (focusEl) focusEl.focus();
+        return;
+      }
+      var dateLabel = dateLongLabel(dateVal);
+      var menuText = bookingMenuLabel(sel);
+      var noticeText = bookingAdvanceNotice(sel);
+      var rows = [
+        ["날짜", dateLabel],
+        ["시간", timeVal],
+        ["예약 메뉴", menuText],
+        ["사전 예약 안내", noticeText],
+        ["인원", party],
+        ["성함", name],
+        ["연락처", phone],
+        ["요청사항", memo || "없음"]
+      ];
+      bkSummary.innerHTML = "";
+      rows.forEach(function (r) {
+        var dtEl = document.createElement("dt");
+        dtEl.textContent = r[0];
+        var ddEl = document.createElement("dd");
+        ddEl.textContent = r[1];
+        bkSummary.appendChild(dtEl);
+        bkSummary.appendChild(ddEl);
+      });
+      bkEmpty.hidden = true;
+      bkSummary.hidden = false;
+      bkNote.hidden = false;
+      bkActions.hidden = false;
+      bkSmsHint.hidden = false;
+      bkCopyFallback.hidden = true;
+      bkCopy.textContent = "예약 내용 복사";
+      bkCopy.classList.remove("copy-ok");
+
+      var lines = [
+        "[대박이네 김치찜과냉면 예약 요청]",
+        "날짜: " + dateLabel,
+        "시간: " + timeVal,
+        "예약 메뉴: " + menuText,
+        "사전 예약 안내: " + noticeText,
+        "인원: " + party,
+        "성함: " + name,
+        "연락처: " + phone
+      ];
+      if (memo) lines.push("요청사항: " + memo);
+      lines.push("(온라인 예약은 확정이 아니며, 전화·문자 접수 후 가게 확인으로 확정됩니다)");
+      bkText = lines.join("\n");
+      bkSms.href = PHONE_SMS + "?body=" + encodeURIComponent(bkText);
+      try { bkSummary.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e1) { /* 스크롤은 되지 않아도 정리 내용은 보인다 */ }
+    });
+  }
+
+  if (bkCopy) {
+    bkCopy.addEventListener("click", function () {
+      if (!bkText) return;
+      copyText(bkText, function () {
+        bkCopy.textContent = "복사했습니다";
+        bkCopy.classList.add("copy-ok");
+        bkCopyFallback.hidden = true;
+        setTimeout(function () { bkCopy.textContent = "예약 내용 복사"; bkCopy.classList.remove("copy-ok"); }, 1800);
+      }, function () {
+        bkCopyFallback.textContent = bkText;
+        bkCopyFallback.hidden = false;
+        selectNode(bkCopyFallback);
+      });
+    });
+  }
+
+  /* ── 5. 배달 주문 ───────────────────────────────────── */
+  // 매장 기준 좌표: 강원특별자치도 동해시 효자남길 27-3
+  // 출처(2026-12-19 확인): Kakao Map 역지오코딩(37.4885873, 129.1070016 → 해당 도로명주소),
+  //                        Google Maps 지오코딩(같은 주소 → 동일 좌표)
+  var STORE_LAT = 37.4885873;
+  var STORE_LNG = 129.1070016;
+  var FREE_DELIVERY_KM = 1.5;
+
+  var orderMenu = document.querySelector(".order-menu");
+  var orderItems = Array.prototype.slice.call(document.querySelectorAll(".order-item"));
+  var dlAddr = document.getElementById("dlAddr");
+  var geoBtn = document.getElementById("geoBtn");
+  var geoResult = document.getElementById("geoResult");
+  var sumItems = document.getElementById("sumItems");
+  var sumTotal = document.getElementById("sumTotal");
+  var sumInfo = document.getElementById("sumInfo");
+  var dlSms = document.getElementById("dlSms");
+  var dlCopy = document.getElementById("dlCopy");
+  var dlHint = document.getElementById("dlHint");
+  var dlCopyFallback = document.getElementById("dlCopyFallback");
+  var cashWrap = document.getElementById("cashMemoWrap");
+  var cashMemo = document.getElementById("dlCashMemo");
+  var deliveryCard = document.querySelector("#delivery .delivery-card");
+  var payRadios = Array.prototype.slice.call(document.querySelectorAll('input[name="pay"]'));
+  var geoState = { status: "none", km: null };
+  var dlText = "";
+
+  function won(n) { return n.toLocaleString("ko-KR") + "원"; }
+  function fmtKm(km) { return km < 1 ? Math.round(km * 1000) + "m" : km.toFixed(1) + "km"; }
+  function haversineKm(lat1, lon1, lat2, lon2) {
+    var R = 6371;
+    var rad = function (d) { return d * Math.PI / 180; };
+    var dLat = rad(lat2 - lat1);
+    var dLon = rad(lon2 - lon1);
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+            Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    return 2 * R * Math.asin(Math.sqrt(a));
+  }
+
+  function payChoice() {
+    var val = "만나서 카드 결제";
+    payRadios.forEach(function (r) { if (r.checked) val = r.value; });
+    return val;
+  }
+
+  function freeDeliverySummary() {
+    if (geoState.status === "in") return "무료배달 가능 지역입니다 (직선 약 " + fmtKm(geoState.km) + ")";
+    if (geoState.status === "out") return "반경 1.5km 초과 — 배달의민족·쿠팡이츠에서 주문";
+    if (geoState.status === "error") return "위치 확인 못 함 — 전화·문자로 확인";
+    return "미확인 — 전화·문자로 확인";
+  }
+
+  function orderLines() {
+    var lines = [];
+    orderItems.forEach(function (it) {
+      var q = parseInt(it.querySelector(".qty-n").textContent, 10) || 0;
+      if (q > 0) {
+        lines.push({
+          name: it.getAttribute("data-name"),
+          price: parseInt(it.getAttribute("data-price"), 10),
+          qty: q
+        });
+      }
+    });
+    return lines;
+  }
+
+  function refreshOrder() {
+    var lines = orderLines();
+    var total = 0;
+    lines.forEach(function (l) { total += l.price * l.qty; });
+
+    sumItems.innerHTML = "";
+    if (!lines.length) {
+      var emptyLi = document.createElement("li");
+      emptyLi.className = "sum-empty";
+      emptyLi.textContent = "아직 담은 메뉴가 없습니다. 위 메뉴에서 + 버튼으로 담아 주세요.";
+      sumItems.appendChild(emptyLi);
+    } else {
+      lines.forEach(function (l) {
+        var li = document.createElement("li");
+        var nm = document.createElement("span");
+        nm.className = "nm";
+        nm.textContent = l.name + " × " + l.qty;
+        var amt = document.createElement("span");
+        amt.className = "amt";
+        amt.textContent = won(l.price * l.qty);
+        li.appendChild(nm);
+        li.appendChild(amt);
+        sumItems.appendChild(li);
+      });
+    }
+    sumTotal.textContent = won(total);
+
+    var addr = dlAddr ? dlAddr.value.trim() : "";
+    var pay = payChoice();
+    var cash = "";
+    if (pay === "만나서 현금 결제" && cashMemo) cash = cashMemo.value.trim();
+
+    var infoRows = [
+      ["배달 주소", addr || "미입력"],
+      ["무료배달", freeDeliverySummary()],
+      ["결제 방법", pay + (cash ? " (" + cash + ")" : "")]
+    ];
+    sumInfo.innerHTML = "";
+    infoRows.forEach(function (r) {
+      var dt = document.createElement("dt");
+      dt.textContent = r[0];
+      var dd = document.createElement("dd");
+      dd.textContent = r[1];
+      sumInfo.appendChild(dt);
+      sumInfo.appendChild(dd);
+    });
+
+    if (lines.length) {
+      var smsLines = ["[대박이네 김치찜과냉면 배달 주문]"];
+      lines.forEach(function (l, i) {
+        smsLines.push((i + 1) + ". " + l.name + " × " + l.qty + " — " + won(l.price * l.qty));
+      });
+      smsLines.push("총 주문 금액: " + won(total));
+      smsLines.push("배달 주소: " + (addr || "(주소를 꼭 적어 주세요)"));
+      smsLines.push("무료배달 확인: " + freeDeliverySummary());
+      smsLines.push("결제 방법: " + pay + (cash ? " (" + cash + ")" : ""));
+      smsLines.push("(주문 확인은 가게에서 전화로 안내드립니다)");
+      dlText = smsLines.join("\n");
+      dlSms.href = PHONE_SMS + "?body=" + encodeURIComponent(dlText);
+      dlHint.hidden = true;
+      dlCopyFallback.hidden = true;
+    } else {
+      dlText = "";
+      dlSms.href = PHONE_SMS;
+    }
+  }
+
+  if (orderMenu) {
+    orderMenu.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest(".qty-btn") : null;
+      if (!btn) return;
+      var item = btn.closest(".order-item");
+      if (!item) return;
+      var nEl = item.querySelector(".qty-n");
+      var n = parseInt(nEl.textContent, 10) || 0;
+      if (btn.classList.contains("qty-plus")) n = Math.min(n + 1, 99);
+      else n = Math.max(n - 1, 0);
+      nEl.textContent = String(n);
+      item.querySelector(".qty-minus").disabled = (n === 0);
+      item.classList.toggle("has-qty", n > 0);
+      refreshOrder();
+    });
+  }
+
+  if (dlAddr) dlAddr.addEventListener("input", refreshOrder);
+  if (cashMemo) cashMemo.addEventListener("input", refreshOrder);
+  payRadios.forEach(function (r) {
+    r.addEventListener("change", function () {
+      if (cashWrap) cashWrap.hidden = (payChoice() !== "만나서 현금 결제");
+      refreshOrder();
+    });
+  });
+
+  function showGeoResult(kind, text) {
+    if (!geoResult) return;
+    geoResult.hidden = false;
+    geoResult.className = "geo-result" + (kind ? " " + kind : "");
+    geoResult.textContent = text;
+  }
+
+  if (geoBtn) {
+    geoBtn.addEventListener("click", function () {
+      if (!navigator.geolocation) {
+        geoState = { status: "error", km: null };
+        showGeoResult("err", "이 브라우저에서는 위치 확인을 사용할 수 없습니다. 주소를 적어 전화·문자로 문의해 주세요.");
+        refreshOrder();
+        return;
+      }
+      showGeoResult("", "현재 위치를 확인하는 중입니다…");
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        var km = haversineKm(pos.coords.latitude, pos.coords.longitude, STORE_LAT, STORE_LNG);
+        if (km <= FREE_DELIVERY_KM) {
+          geoState = { status: "in", km: km };
+          showGeoResult("ok", "무료배달 가능 지역입니다. 현재 위치에서 매장까지 직선거리 약 " + fmtKm(km) + "입니다. 아래 대면 결제(만나서 카드·현금) 주문서를 작성해 문자 또는 전화(033-521-9995)로 접수해 주세요.");
+          if (deliveryCard) deliveryCard.classList.remove("is-highlight");
+        } else {
+          geoState = { status: "out", km: km };
+          showGeoResult("out", "현재 위치에서 매장까지 직선거리 약 " + fmtKm(km) + "로, 반경 1.5km를 초과하여 자체 무료배달 대상이 아닙니다. 배달의민족 또는 쿠팡이츠에서 '대박이네 김치찜'을 검색해 주문해 주세요.");
+          if (deliveryCard) {
+            deliveryCard.classList.add("is-highlight");
+            try { deliveryCard.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e2) { /* 스크롤 못 해도 강조는 보인다 */ }
+          }
+        }
+        refreshOrder();
+      }, function (err) {
+        geoState = { status: "error", km: null };
+        if (err && err.code === 1) {
+          showGeoResult("err", "위치 권한이 허용되지 않았습니다. 기기 설정에서 위치를 허용하거나, 주소를 적어 전화·문자로 문의해 주세요.");
+        } else {
+          showGeoResult("err", "현재 위치를 확인하지 못했습니다. 잠시 후 다시 시도하거나 주소를 적어 전화·문자로 문의해 주세요.");
+        }
+        if (deliveryCard) deliveryCard.classList.remove("is-highlight");
+        refreshOrder();
+      }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 0 });
+    });
+  }
+
+  if (dlSms) {
+    dlSms.addEventListener("click", function (e) {
+      if (!orderLines().length) {
+        e.preventDefault();
+        dlHint.textContent = "먼저 위 메뉴에서 담아 주세요.";
+        dlHint.hidden = false;
+        try { dlHint.scrollIntoView({ block: "nearest" }); } catch (e3) {}
+      }
+    });
+  }
+
+  if (dlCopy) {
+    dlCopy.addEventListener("click", function () {
+      if (!orderLines().length) {
+        dlHint.textContent = "먼저 위 메뉴에서 담아 주세요.";
+        dlHint.hidden = false;
+        dlCopyFallback.hidden = true;
+        return;
+      }
+      copyText(dlText, function () {
+        dlHint.hidden = true;
+        dlCopyFallback.hidden = true;
+        dlCopy.textContent = "복사했습니다";
+        dlCopy.classList.add("copy-ok");
+        setTimeout(function () { dlCopy.textContent = "주문서 복사"; dlCopy.classList.remove("copy-ok"); }, 1800);
+      }, function () {
+        dlCopyFallback.textContent = dlText;
+        dlCopyFallback.hidden = false;
+        selectNode(dlCopyFallback);
+      });
+    });
+  }
+
+  if (sumItems) refreshOrder();
+
+  /* ── 3. 연도 ──────────────────────────────────────── */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
