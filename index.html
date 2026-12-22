@@ -621,7 +621,7 @@
         </span>
         <span>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-          평일 17:00–22:00 · 주말·공휴일 11:00–22:00
+          평일 17:00–22:00 · 토요일·일요일·공휴일 11:00–22:00
         </span>
       </p>
     </div>
@@ -641,7 +641,7 @@
           <div class="ico" aria-hidden="true">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
           </div>
-          <div><dt>영업시간</dt><dd>평일 17:00–22:00<small>토·일·공휴일 11:00–22:00</small></dd></div>
+          <div><dt>영업시간</dt><dd>평일 17:00–22:00<small>토요일 11:00–22:00 · 일요일·공휴일 11:00–22:00</small></dd></div>
         </div>
         <div class="fact">
           <div class="ico" aria-hidden="true">
@@ -821,7 +821,7 @@
           </div>
           <label class="field"><span>연락처</span><input type="tel" id="bkPhone" autocomplete="tel" inputmode="tel" placeholder="예) 010-1234-5678"></label>
           <label class="field"><span>요청사항 <em>선택</em></span><textarea id="bkMemo" rows="2" placeholder="예) 아기 의자 필요, 조용한 자리 부탁드려요"></textarea></label>
-          <p class="field-hint" id="bkHoursHint">평일 17:00–22:00 · 토·일·공휴일 11:00–22:00(14:00–17:00 재료 준비). 공휴일은 주말 시간표를 따릅니다. 시간은 30분 간격으로 표시되며, 수육(6시간 전)·생선구이(2시간 전)를 선택하면 그 기준 이후 시간부터 표시됩니다.</p>
+          <p class="field-hint" id="bkHoursHint">평일 17:00–22:00 · 토요일·일요일·공휴일 11:00–22:00(14:00–17:00 재료 준비). 공휴일은 주말 시간표를 따릅니다. 시간은 30분 간격으로 표시되며, 수육(6시간 전)·생선구이(2시간 전)를 선택하면 그 기준 이후 시간부터 표시됩니다.</p>
           <button class="btn btn-primary" type="button" id="bkMake">예약 요청 정리</button>
           <p class="form-error" id="bkError" role="alert" hidden></p>
         </div>
@@ -958,11 +958,12 @@
               <caption>영업시간</caption>
               <tbody>
                 <tr><th scope="row">월 ~ 금</th><td>17:00 – 22:00</td></tr>
-                <tr><th scope="row">토 · 일 · 공휴일</th><td>11:00 – 22:00</td></tr>
+                <tr><th scope="row">토요일</th><td>11:00 – 22:00</td></tr>
+                <tr><th scope="row">일요일 · 공휴일</th><td>11:00 – 22:00</td></tr>
                 <tr class="muted"><th scope="row">재료 준비</th><td>14:00 – 17:00</td></tr>
               </tbody>
             </table>
-            <p class="hours-note">재료 준비 시간(14:00–17:00)은 토·일·공휴일에 해당합니다. 배달 주문 시간은 배달앱에서 확인해 주세요.</p>
+            <p class="hours-note">재료 준비 시간(14:00–17:00)은 토요일·일요일·공휴일에 해당합니다. 배달 주문 시간은 배달앱에서 확인해 주세요.</p>
             <div class="tel-line">
               <span style="font-size:13px; font-weight:700; color:var(--ink-3)">전화</span>
               <a class="t" href="tel:033-521-9995">033-521-9995</a>
@@ -1186,7 +1187,7 @@
   "use strict";
 
   /* ── 1. 지금 영업 중 표시 (한국 시간 기준) ───────────────
-     월~금 17:00–22:00 / 토·일·공휴일 11:00–22:00 (14:00–17:00 재료 준비)
+     월~금 17:00–22:00 / 토요일·일요일·공휴일 11:00–22:00 (14:00–17:00 재료 준비)
      공휴일 여부는 알 수 없어 토·일 시간표를 그대로 적용합니다. */
   var HOURS = {
     weekday: { open: 17 * 60, close: 22 * 60, breakStart: null, breakEnd: null },
