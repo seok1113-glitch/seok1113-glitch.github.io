@@ -1134,7 +1134,7 @@
       <div class="delivery-card" style="margin-top:16px">
         <div>
           <p style="font-size:15.5px; color:var(--ink-2); line-height:1.75">
-            배달앱에서도 주문하실 수 있습니다. <b style="color:var(--ink)">쿠팡이츠</b>와 <b style="color:var(--ink)">배달의민족</b>에서 <b style="color:var(--ink)">‘대박이네 김치찜’</b>을 검색해 주세요.
+            배달앱에서도 주문하실 수 있습니다. <b style="color:var(--ink)">쿠팡이츠</b>와 <b style="color:var(--ink)">배달의민족</b>에서 <b style="color:var(--ink)">‘대박 김치찜’</b>을 검색해 주세요.
             반경 1.5km 밖은 배달앱 또는 전화 문의를 이용해 주세요. 배달 가능 지역과 최소 주문 금액, 영업시간은 앱에서 확인하실 수 있습니다.
           </p>
           <div class="apps">
@@ -1924,7 +1924,7 @@
           if (deliveryCard) deliveryCard.classList.remove("is-highlight");
         } else {
           geoState = { status: "out", km: km };
-          showGeoResult("out", "현재 위치에서 매장까지 직선거리 약 " + fmtKm(km) + "로, 반경 1.5km를 초과하여 자체 무료배달 대상이 아닙니다. 배달의민족 또는 쿠팡이츠에서 '대박이네 김치찜'을 검색해 주문해 주세요.");
+          showGeoResult("out", "현재 위치에서 매장까지 직선거리 약 " + fmtKm(km) + "로, 반경 1.5km를 초과하여 자체 무료배달 대상이 아닙니다. 배달의민족 또는 쿠팡이츠에서 '대박 김치찜'을 검색해 주문해 주세요.");
           if (deliveryCard) {
             deliveryCard.classList.add("is-highlight");
             try { deliveryCard.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e2) { /* 스크롤 못 해도 강조는 보인다 */ }
